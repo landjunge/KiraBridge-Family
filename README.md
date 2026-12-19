@@ -2,6 +2,8 @@
 
 Ein Einstieg für Menschen und KI-Assistenten. Der Produktcode bleibt in seinen Repos. Für KI-Arbeit zuerst [AGENTS.md](AGENTS.md) lesen.
 
+## Family-Kern
+
 | Repo | Zuständigkeit |
 | --- | --- |
 | [KiraBridge](https://github.com/landjunge/KiraBridge) | Verbindet Bedienoberflächen, Tools und Systeme und leitet Aufträge und Rückmeldungen weiter. |
@@ -11,8 +13,14 @@ Ein Einstieg für Menschen und KI-Assistenten. Der Produktcode bleibt in seinen 
 | [TollGate](https://github.com/landjunge/TollGate) | Anbieter- und Modellkatalog, Kosten und Budgetregeln. |
 | [Agent Authority](https://github.com/landjunge/AgentAuthority) | Nachvollziehbarkeit und Nachweise über Agentenaktionen und Berechtigungen. |
 | [Kiras Showbox](https://github.com/landjunge/KirasShowbox) | Zeigt Status, Hinweise und Demos der Family. |
-| [BlockDesign](https://github.com/landjunge/BlockDesign) | Sprachgesteuerter Layout-Editor für Blockentwürfe, Raster und Eigenschaften. Der ältere private Stand [block-design](https://github.com/landjunge/block-design) ist separat und kein zusätzliches Produkt. |
 
-**Zielbild:** ThreadDesk hält Aufgabe und Arbeitsstand fest. KiraBridge verbindet die Komponenten und leitet Aufträge und Antworten weiter. KirOS stellt die Agentensitzungen bereit. TollGate, 4AllPass und Agent Authority ergänzen Budget, Zugang und Nachweise. Showbox macht die Family sichtbar; BlockDesign dient dem Layoutentwurf. Das Zielbild ist kein Nachweis, dass jede Verbindung bereits produktiv läuft.
+**Zielbild:** ThreadDesk hält Aufgabe und Arbeitsstand fest. KiraBridge verbindet die Komponenten und leitet Aufträge und Antworten weiter. KirOS stellt die Agentensitzungen bereit. TollGate, 4AllPass und Agent Authority ergänzen Budget, Zugang und Nachweise. Showbox macht die Family sichtbar. Das Zielbild ist kein Nachweis, dass jede Verbindung bereits produktiv läuft.
+
+## Eigenständige Zusatzprojekte
+
+Diese Projekte gehören nicht zum Family-Kern. Die Übersicht dokumentiert Berührungspunkte, ohne eine Anbindung vorwegzunehmen.
+
+- **[BlockDesign](https://github.com/landjunge/BlockDesign):** Sprachgesteuerter Layout-Editor. Wie und ob er an die Family angebunden wird, ist offen. Der ältere private Stand [block-design](https://github.com/landjunge/block-design) ist separat und kein zusätzliches Produkt.
+- **[Kira Audio MIDI Studio](https://github.com/landjunge/KiraAudioMIDIStudio) (privat):** Eigenständiges Audio-/MIDI-Studio für iPad und macOS. Nicht mit dem Logic-Modul oder dem MIDI-Router von KiraBridge gleichsetzen; eine produktive Anbindung ist hier nicht bestätigt.
 
 **Quellen:** Laufende Arbeit im Big Plan und in den Fachthreads. Code und Tests in den Produktrepos. Dauerhafte gemeinsame Entscheidungen in der [Entscheidungsübersicht](decisions/README.md).

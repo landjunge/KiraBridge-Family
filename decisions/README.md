@@ -2,11 +2,12 @@
 
 ## Beschlossen
 
-- **2026-12-19:** Genau ein privates Einstiegsrepo. Der Produktcode bleibt in seinen Repos. BlockDesign gehört zur Übersicht.
+- **2026-12-19:** Genau ein privates Einstiegsrepo. Der Produktcode bleibt in seinen Repos. BlockDesign steht als eigenständiges Zusatzprodukt in der Übersicht, nicht im Family-Kern. Kira Audio MIDI Studio steht separat neben dem Kern.
 - Laufende Arbeit im Big Plan und in den Fachthreads; dieses Repo verweist dorthin, statt Aufgabenlisten zu duplizieren.
 
 ## Noch offen
 
+- Ob und wie BlockDesign mit der Family verbunden wird, ist offen.
 - Wer pflegt die Übersicht je Projekt und wann?
 - Welche Schnittstellen sollen gemeinsame Standards werden?
 - Welche Ende-zu-Ende-Nachweise brauchen wir für Mac und Debian?
