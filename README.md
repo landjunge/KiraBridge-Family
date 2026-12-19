@@ -12,9 +12,12 @@ Ein Einstieg für Menschen und KI-Assistenten. Der Produktcode bleibt in seinen 
 | [4AllPass](https://github.com/landjunge/4AllPass) | Verwaltung von Schlüsseln, Zugangsdaten und Freigaben. |
 | [TollGate](https://github.com/landjunge/TollGate) | Anbieter- und Modellkatalog, Kosten und Budgetregeln. |
 | [Agent Authority](https://github.com/landjunge/AgentAuthority) | Nachvollziehbarkeit und Nachweise über Agentenaktionen und Berechtigungen. |
-| [Kiras Showbox](https://github.com/landjunge/KirasShowbox) | Zeigt Status, Hinweise und Demos der Family. |
 
-**Zielbild:** ThreadDesk hält Aufgabe und Arbeitsstand fest. KiraBridge verbindet die Komponenten und leitet Aufträge und Antworten weiter. KirOS stellt die Agentensitzungen bereit. TollGate, 4AllPass und Agent Authority ergänzen Budget, Zugang und Nachweise. Showbox macht die Family sichtbar. Das Zielbild ist kein Nachweis, dass jede Verbindung bereits produktiv läuft.
+**Zielbild:** ThreadDesk hält Aufgabe und Arbeitsstand fest. KiraBridge verbindet die Komponenten und leitet Aufträge und Antworten weiter. KirOS stellt die Agentensitzungen bereit. TollGate, 4AllPass und Agent Authority ergänzen Budget, Zugang und Nachweise. Das Zielbild ist kein Nachweis, dass jede Verbindung bereits produktiv läuft.
+
+## Gemeinsames Family-Modul
+
+**[Kiras Showbox](https://github.com/landjunge/KirasShowbox)** ist ein einbettbares Präsentationsmodul mit eigenem Repo, kein siebtes Kernprodukt. Der Webplayer zeigt Inhalte aus Family-Projektpaketen als Vorschau oder eingebettete Ansicht; der Market bietet Kampagnen-Downloads. Der Player und ein Einbettungsbeispiel sind im Showbox-Repo dokumentiert. Die Einbindung in weitere Oberflächen der Family ist noch in Entwicklung; ein durchgängiger Einbau in alle Apps ist nicht nachgewiesen.
 
 ## Eigenständige Zusatzprojekte
 

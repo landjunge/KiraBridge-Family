@@ -3,6 +3,7 @@
 ## Beschlossen
 
 - **2026-12-19:** Genau ein privates Einstiegsrepo. Der Produktcode bleibt in seinen Repos. BlockDesign steht als eigenständiges Zusatzprodukt in der Übersicht, nicht im Family-Kern. Kira Audio MIDI Studio steht separat neben dem Kern.
+- **2026-12-19:** Sechs Kernprodukte. Kiras Showbox ist ein gemeinsames, einbettbares Präsentationsmodul mit eigenem Repo. Die Einbindung in einzelne Apps separat verifizieren.
 - Laufende Arbeit im Big Plan und in den Fachthreads; dieses Repo verweist dorthin, statt Aufgabenlisten zu duplizieren.
 
 ## Noch offen
