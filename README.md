@@ -15,6 +15,10 @@ Ein Einstieg für Menschen und KI-Assistenten. Der Produktcode bleibt in seinen 
 
 **Zielbild:** ThreadDesk hält Aufgabe und Arbeitsstand fest. KiraBridge verbindet die Komponenten und leitet Aufträge und Antworten weiter. KirOS stellt die Agentensitzungen bereit. TollGate, 4AllPass und Agent Authority ergänzen Budget, Zugang und Nachweise. Das Zielbild ist kein Nachweis, dass jede Verbindung bereits produktiv läuft.
 
+## Family-Plattform
+
+Das private Repo **[KiraBridge-Family-Platform](https://github.com/landjunge/KiraBridge-Family-Platform)** ist für das gemeinsame Portal auf Debian zuständig: Google-Anmeldung, Einladungen, Konten, Betriebsanleitungen und die Abnahme vor dem Pilot. Der Portal-Prototyp wird getrennt getestet; es gibt noch keinen produktiven Family-Login. App-Code, Versionsübersicht und Download-Plan bleiben an ihren bisherigen Orten.
+
 ## Gemeinsames Family-Modul
 
 **[Kiras Showbox](https://github.com/landjunge/KirasShowbox)** ist ein einbettbares Präsentationsmodul mit eigenem Repo, kein siebtes Kernprodukt. Der Webplayer zeigt Inhalte aus Family-Projektpaketen als Vorschau oder eingebettete Ansicht; der Market bietet Kampagnen-Downloads. Der Player und ein Einbettungsbeispiel sind im Showbox-Repo dokumentiert. Die Einbindung in weitere Oberflächen der Family ist noch in Entwicklung; ein durchgängiger Einbau in alle Apps ist nicht nachgewiesen.
