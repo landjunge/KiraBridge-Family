@@ -29,7 +29,7 @@ Die folgenden Standardzweige wurden am 26.12.2026 direkt abgeglichen. Dieser Sta
 | Agent Authority | [master · 1a1bc43b](https://github.com/landjunge/AgentAuthority/commit/1a1bc43b86ff713195549040d41ae2e3a5866064) |
 | Kiras Showbox | [main · deb906d0](https://github.com/landjunge/KirasShowbox/commit/deb906d02c421f377671837d413f3c0361530427) |
 
-**KiraBridge-Betrieb:** Auf dem Intel-Mac wurde RC96 (`402e498c146b`) am 26.12. direkt am laufenden Prozess bestätigt. Der letzte dokumentierte produktive Debian-Stand ist RC91; RC97 und weitere Korrekturen wurden als private Kandidaten gebaut und geprüft, jedoch nicht produktiv installiert. Öffentliche Downloads bleiben die in den Produkt-READMEs verlinkten veröffentlichten Pakete. Keine neue Gesamtfreigabe.
+**KiraBridge-Betrieb:** Auf dem Intel-Mac wurde am 26.12. RC97 (`3f9a9569`) als privates Paket installiert; der laufende Dienst und die Verbindung zu ChatGPT wurden bestätigt. Im Live-Test funktionierten die Befehlsübergabe im vorhandenen Terminal-Tab, ein neuer Tab mit Startbefehl und die Auswahl des richtigen Codex-Tabs. Die eigentliche Codex-Promptübergabe, die neu gestartete Desktop-Oberfläche und der automatische Start nach einem Mac-Neustart bleiben offen. Der letzte dokumentierte produktive Debian-Stand ist RC91. Öffentliche Downloads bleiben die in den Produkt-READMEs verlinkten veröffentlichten Pakete. Keine neue Gesamtfreigabe.
 
 ## Historischer Plattform-Audit · 22.12.2026
 
