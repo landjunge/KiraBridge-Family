@@ -1,0 +1,29 @@
+# Gemeinsames UI-Schema der KiraBridge Family
+
+**Designentscheidung 26.12.2026:** Neue Family-Oberflächen übernehmen die vorhandene gemeinsame Formensprache. Die öffentliche [Family-Übersicht](../README.md) ist die Referenz für die klare Unterscheidung zwischen sechs Kernprogrammen und eigenständigen Zusatzwerkzeugen. Diese Vorgabe betrifft den späteren UI-Ausbau; keine sofortige Umgestaltung produktiver Fenster.
+
+## Gemeinsamer Header
+
+1. **Obere Hauptreihe:** exakt die sechs Kernprodukte KiraBridge, ThreadDesk, KirOS, 4AllPass, TollGate, Agent Authority in einer festen, konsistenten Anordnung. Gleich große Haupt-Icons, bestehende Produktnavigation, jeweilige Originalfarbe.
+2. **Darunter eine separate, kleinere Zusatztool-Leiste:** BlockDesign, Kira Audio MIDI Studio und KirasShowbox. Sie nutzt die freigegebene zweite Icon-Linie mit schlankerem Rahmen und abgeschrägten Ecken, einheitliche optische Maße innerhalb dieser Reihe. Weitere eigenständige Zusatztools können später explizit in dieselbe Leiste aufgenommen werden. Keine bloßen Entwicklungsbibliotheken hineinmischen.
+3. **Gemeinsames Modul statt individuelle Kopie:** Die Umsetzung soll auf dem vorhandenen Family-Header/Appbar-Vertrag aufbauen: eine gepflegte Komponente und ein versionierter Katalog, aus dem alle passenden Oberflächen ihre Darstellung ableiten. Die bestehende Struktur darf nicht zu sechs auseinanderlaufenden Varianten werden.
+4. **Eigenständige Zusatztools bleiben eigenständig:** Der Header verlinkt bzw. öffnet die zugehörige Anwendung über den vorgesehenen Host-Weg; eine Verknüpfung bedeutet nicht automatisch, dass eine App installiert, verbunden oder vollständig integriert ist. Status und Rückmeldung müssen den echten Zustand benennen.
+5. Alte Header-Regeln zu Position und Bedienung bleiben Referenz: Magnet mittig, Sidebar-Schalter rechts, gleiche Form/Abstände, keine beliebigen Fachbuttons im Header. Beim späteren Umbau die ausdrücklich freigegebene Zusatztool-Zeile ergänzen; sonst keine unbesprochene Layoutänderung.
+
+## Weitere Oberflächen
+
+- Vorhandene Family-Komponenten, Schrift-/Abstandsregeln, Farbtokens, Navigations- und Statuskonventionen übernehmen. Produktbezogene Fachaktionen gehören in Hauptbereich oder passende Seitenleiste; die genauen Sidebar-Anpassungen sind eine getrennte Entscheidung.
+- Die Showbox ist ein gemeinsames Präsentations- und Hilfemodul, das nicht die eigentliche Detailansicht verdrängen darf. Aktivhilfe ist unabhängig vom allgemeinen Film- und Tipp-Programm.
+- Schmale Fenster, Bildschirmauflösung, sichtbare Icon-Größe, helle/dunkle Ansicht und Tastaturbedienung berücksichtigen; eine neue Anwendung darf nicht bei abweichender Anzeige unbenutzbar werden.
+- Magnetmodus für die sechs Kernprodukte nach bestehendem Vertrag prüfen: ein konsistenter sichtbarer Wechsel bei gleicher Fensterposition und Größe.
+
+## Farb- und Icon-Referenz
+
+- [Verbindliche Icon-Gestaltung](ICON-DESIGN.md)
+- [Maschinenlesbare Farbwerte](design/ICON-COLORS.json)
+- [Bestehende KiraBridge UI-Struktur](https://github.com/landjunge/KiraBridge/blob/main/docs/UI-SCHEMA.md)
+- [Gemeinsamer ThreadDesk-Appbar-Vertrag](https://github.com/landjunge/ThreadDesk/blob/main/docs/contracts/appbar-v1.md)
+
+## Abnahme vor dem späteren Umbau
+
+Die vorhandene freigegebene KiraBridge/KirOS-Oberfläche als konkrete Referenz sichern; anschließend einen Header-Ausbaustand mit oberer Hauptreihe und kleinerer Zusatzreihe vorzeigen. Die exakten pixelgenauen Maße der neuen Zusatzreihe und ihr Verhalten bei schmalen Fenstern anhand dieser Referenz festlegen und abnehmen, anstatt sie jetzt ohne Sichtprüfung zu erfinden. Alle Hosts mit demselben Katalog rendern, sichtbare Größen und Farben vergleichen, die tatsächlichen Öffnungsaktionen inklusive Status-/Fehlerfällen überprüfen. Keine neue Produktklassifizierung, Migration oder Änderungen der bestehenden Fenster allein durch diese Dokumentation.
