@@ -1,5 +1,19 @@
 # KiraBridge Family
 
+<p align="center">
+  <a href="https://github.com/landjunge/KiraBridge#readme" title="KiraBridge"><img src="https://raw.githubusercontent.com/landjunge/KiraBridge/f9bdd445f73222ecf3db25f27bc4f494c943dc41/assets/readme/normalized/KiraBridge-large.svg" alt="KiraBridge" width="88" height="88"></a>
+  &nbsp;
+  <a href="https://github.com/landjunge/ThreadDesk#readme" title="ThreadDesk"><img src="https://raw.githubusercontent.com/landjunge/ThreadDesk/e2956f02162c8d0c6215ccb0a34eaeda032ff8dc/assets/readme/normalized/ThreadDesk-large.svg" alt="ThreadDesk" width="88" height="88"></a>
+  &nbsp;
+  <a href="https://github.com/landjunge/KirOS#readme" title="KirOS"><img src="https://raw.githubusercontent.com/landjunge/KirOS/2838b771320889048332e6b8564f52fee3f8c2c5/assets/readme/normalized/KirOS-large.svg" alt="KirOS" width="88" height="88"></a>
+  &nbsp;
+  <a href="https://github.com/landjunge/4AllPass#readme" title="4AllPass"><img src="https://raw.githubusercontent.com/landjunge/4AllPass/464e5ad3d717ca3124e71b84e5ae843d71498bb0/assets/readme/normalized/4AllPass-large.svg" alt="4AllPass" width="88" height="88"></a>
+  &nbsp;
+  <a href="https://github.com/landjunge/TollGate#readme" title="TollGate"><img src="https://raw.githubusercontent.com/landjunge/TollGate/291b28ddb42ba52a9874e8c181ae1a73fe9b36d3/assets/readme/normalized/TollGate-large.svg" alt="TollGate" width="88" height="88"></a>
+  &nbsp;
+  <a href="https://github.com/landjunge/AgentAuthority#readme" title="Agent Authority"><img src="https://raw.githubusercontent.com/landjunge/AgentAuthority/1a1bc43b86ff713195549040d41ae2e3a5866064/assets/readme/normalized/Agent-Authority-large.svg" alt="Agent Authority" width="88" height="88"></a>
+</p>
+
 **Du sagst, was du erledigen möchtest. Deine KI arbeitet mit deinen Programmen, Projekten und Werkzeugen.**
 
 Die KiraBridge Family verbindet sechs eigenständige Anwendungen zu einer gemeinsamen Arbeitsumgebung. Du kannst mit deiner KI sprechen oder schreiben, Aufgaben vorbereiten, Informationen wiederfinden und mehrere KI-Assistenten zusammenarbeiten lassen, ohne jedes Fenster und jeden einzelnen Arbeitsschritt selbst bedienen zu müssen.
