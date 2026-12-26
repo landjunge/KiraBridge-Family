@@ -17,7 +17,7 @@
 <p align="center"><sub>Eigenständige Zusatzprojekte</sub><br>
   <a href="https://github.com/landjunge/BlockDesign#readme" title="BlockDesign"><img src="https://raw.githubusercontent.com/landjunge/BlockDesign/main/assets/readme/normalized/BlockDesign-large.svg" alt="BlockDesign" width="48" height="48"></a>
   &nbsp;
-  <sub>Kira Audio MIDI Studio · in Entwicklung</sub>
+  <a href="#weitere-eigenständige-projekte" title="Kira Audio MIDI Studio – Icon-Entwurf"><img src="assets/icons/KiraAudioMIDIStudio.svg" alt="Kira Audio MIDI Studio" width="48" height="48"></a>
 </p>
 
 **KiraBridge – die Brücke zwischen deiner Sprache, deinem Computer und dem Web.**
