@@ -47,4 +47,16 @@ Der persönliche Family-Dokumentenordner ist **kein** Speicherort für den App-C
 4. Eine kanonische Ablage und dokumentierte Migrationen pro Produkt/Plattform; keine neuen Alias-/doppelten Datenordner als Workaround.
 5. Tatsächliche Struktur im Repo und Installationsmanifest prüfen, Branding/README-Assets gegenchecken, getrennte Nutzer und Daten-/Backup-Erhalt bei Aktualisierung nachweisen. Erst danach als konform kennzeichnen.
 
+## 4. Dauerhafte Umsetzung im Programm und Installer
+
+Eine Ordnerkorrektur gilt erst als abgeschlossen, wenn die jeweils installierte App und ihr Installer dieselben kanonischen Pfade verwenden. Nicht nur Dateien manuell verschieben: pro Produkt die Pfadauflösung, Start-/Initialisierung, Konfigurationsvorlagen, Installations-/Update-/Rollback-Skripte, Hintergrunddienste und Verknüpfungen gegen das gemeinsame Ablagemanifest prüfen und bei Abweichung im zuständigen Quellcode korrigieren. Einen eindeutigen autoritativen Datenpfad pro Rolle haben; keine parallele Ablage oder Rückkehr zu alten Pfaden bei einem weiteren Start. Erforderliche Migrationen nachvollziehbar und reversibel gestalten; vorhandene Nutzerdaten und Schlüssel nicht überschreiben oder ungeprüft löschen.
+
+Verbindliche praktische Abnahme pro Produkt und Plattform:
+
+1. Neuinstallation in isoliertem Testprofil: die App erzeugt ausschließlich die vorgesehenen Daten-/Config-Ordner.
+2. Aktualisierung bzw. Migration einer kontrollierten vorhandenen Installation: Daten, Einstellungen, Rechte und Rückweg bleiben intakt; alter Pfad wird nicht unbesehen wieder verwendet.
+3. Zweiter Start, Fensterschließung/Wiederöffnung und regulärer Neustart der betreffenden App/Dienste: dieselben kanonischen Orte, keine unerwünschten neu angelegten Altordner oder zweite produktive Datenbank.
+4. Funktionale Anwenderprüfung über KiraBridge/ChatGPT bzw. die sichtbare Oberfläche: tatsächlich nutzbare Daten und korrekter Programmstand müssen bestätigt werden. GitHub- und Unit-Tests allein ersetzen diesen Nachweis nicht.
+5. Quellstand, Installer, tatsächlich laufende Programmdatei und Datenpfade im Abnahmebericht gemeinsam festhalten. Erst wenn die Prüfung bestanden ist, ist die Strukturkorrektur fertig. Separate Benutzerprofile und Sicherungen bleiben isoliert.
+
 **Stand:** Struktur der vorhandenen Mac-Repos und des bestehenden KiraBridge-`LocalData`-Standards wurde lesend abgeglichen. Der repo- und plattformübergreifende Angleichungs-/Migrationsplan bleibt separate Arbeit nach der funktionalen Family-Abnahme; durch diese Vorgabe werden keine bestehenden Dateien oder Nutzerdaten verschoben.
