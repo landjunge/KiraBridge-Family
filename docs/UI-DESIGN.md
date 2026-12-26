@@ -17,6 +17,10 @@
 - Schmale Fenster, Bildschirmauflösung, sichtbare Icon-Größe, helle/dunkle Ansicht und Tastaturbedienung berücksichtigen; eine neue Anwendung darf nicht bei abweichender Anzeige unbenutzbar werden.
 - Magnetmodus für die sechs Kernprodukte nach bestehendem Vertrag prüfen: ein konsistenter sichtbarer Wechsel bei gleicher Fensterposition und Größe.
 
+## Zukunft: iPad und iPhone
+
+Die spätere Family soll auch auf iPad und iPhone nutzbar werden. Das iPad ist als vollwertige, an Touch und kleinere Fenster angepasste Arbeitsoberfläche vorgesehen; das iPhone als kompakte Sprach-, Steuerungs- und Statuszentrale. Beide übernehmen dieselbe Produktidentität, Farb-/Icon-Regeln und die wiederverwendbaren Schnittstellen, aber passen Navigation und Informationsdichte an Bildschirm und Bedienung an. Agentenarbeit kann weiterhin auf dem Mac oder eigenen Debian-Server erfolgen, mit authentifizierter persönlicher Sitzung, getrennten Daten/Rollen und nachvollziehbaren Rückmeldungen. iOS-/iPadOS-spezifische Funktionalität und Rechte werden einzeln geprüft; keine Gleichsetzung mit unbeschränkter macOS-Terminal- oder App-Steuerung. Zukunftsplanung, noch kein mobiler Entwicklungs- oder Veröffentlichungstermin.
+
 ## Farb- und Icon-Referenz
 
 - [Verbindliche Icon-Gestaltung](ICON-DESIGN.md)
