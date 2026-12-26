@@ -15,11 +15,11 @@
 </p>
 
 <p align="center"><sub>Eigenständige Zusatzwerkzeuge</sub><br>
-  <a href="https://github.com/landjunge/BlockDesign#readme" title="BlockDesign"><img src="https://raw.githubusercontent.com/landjunge/BlockDesign/main/assets/readme/normalized/BlockDesign-large.svg" alt="BlockDesign" width="48" height="48"></a>
+  <a href="https://github.com/landjunge/BlockDesign#readme" title="BlockDesign"><img src="assets/icons/addons/BlockDesign.svg" alt="BlockDesign" width="48" height="48"></a>
   &nbsp;
-  <a href="#weitere-eigenständige-projekte" title="Kira Audio MIDI Studio"><img src="assets/icons/KiraAudioMIDIStudio.svg" alt="Kira Audio MIDI Studio" width="48" height="48"></a>
+  <a href="#weitere-eigenständige-projekte" title="Kira Audio MIDI Studio"><img src="assets/icons/addons/KiraAudioMIDIStudio.svg" alt="Kira Audio MIDI Studio" width="48" height="48"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/KirasShowbox#readme" title="KirasShowbox"><img src="assets/icons/KirasShowbox.svg" alt="KirasShowbox" width="48" height="48"></a>
+  <a href="https://github.com/landjunge/KirasShowbox#readme" title="KirasShowbox"><img src="assets/icons/addons/KirasShowbox.svg" alt="KirasShowbox" width="48" height="48"></a>
 </p>
 
 **KiraBridge – die Brücke zwischen deiner Sprache, deinem Computer und dem Web.**
