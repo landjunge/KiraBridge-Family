@@ -25,7 +25,7 @@ Daniel hat am 26.12.2026 die Veröffentlichung der tatsächlich installierten, d
 | Produkt | Installierter Stand | Verfügbare Ansichten |
 |---|---|---|
 | KiraBridge | — | folgen |
-| ThreadDesk | — | folgen |
+| ThreadDesk | 0.2.2 · separate installierte Backend-Webansicht | Arbeitsbereich, Graph, Wissenspool, Sicherung und Wiederherstellung (synthetische Demo) |
 | KirOS | 0.8.0rc91 (735825b) | Teamübersicht |
 | 4AllPass | — | folgen |
 | TollGate | 1.0.12 (07168997) | Kosten, Verbrauch, Budget, Vergleich |
