@@ -43,7 +43,16 @@ BlockDesigns bisheriges Original und die bisherigen Studio- und Showbox-Entwürf
 4. Freigegebenen vektorbasierten Master zentral unter `KiraBridge-Family/assets/icons/addons/<Produktname>.svg` (Zusatzwerkzeuge) sowie in den bestehenden Design-Asset-Verzeichnissen des jeweiligen Produktrepos ablegen; keine losen oder nur im README eingebetteten Dateien. Vorherige Originale behalten, nicht löschen.
 5. Gemeinsamen ThreadDesk-README-Katalog/Generator aktualisieren, damit beide Reihen und passende Größen überall automatisch reproduziert werden. Produktname, bestehende Wortmarken und reale Downloadlinks nicht beiläufig verändern; deutsche und englische README gemeinsam abgleichen.
 
-## 5. Abnahme
+## 5. Verbindliche optische Größenprüfung
+
+Gleiche Dateimaße allein reichen nicht: Die tatsächlich sichtbare Außenkante des farbigen Rahmens bestimmt die optische Icon-Größe. Für jedes neue Icon die Bounding Box des sichtbaren Rahmens (nicht die SVG-Leinwand, nicht Schatten oder Glow) in logischen Pixeln messen, horizontal und vertikal zentrieren und auf die festgelegte Größe der jeweiligen Produktlinie normalisieren. Die bestehenden freigegebenen Referenzen und der ThreadDesk-Header-/Appbar-Vertrag bestimmen die Sollmaße. Die Haupt- und Zusatzlinie getrennt vergleichen; absichtlich kleinere Zusatz-Icons sind kein Fehler.
+
+- Master 512 × 512; die Varianten 48/128/256/512 immer aus demselben Master ableiten, nicht unabhängig skalieren. Einheitliche transparente Ränder und identische Ausrichtung innerhalb jeder Linie.
+- Für jede Größe Soll-Bounding-Box und Ist-Bounding-Box messen und dokumentieren; maximale Abweichung innerhalb einer Linie 1 logischer Pixel je Kante. Optische Vergleichsansicht aller Icons nebeneinander erstellen, bei 1× und 2× Skalierung, hell und dunkel. Bei einer Abweichung den Rahmen/Innenabstand korrigieren, nicht das Motiv verzerren oder eine bestehende Wortmarke ändern.
+- Zusätzlich die echte Kopfleiste aller installierten Family-Apps und die Desktop-/Dock-Icons auf demselben System mit gleicher Skalierung vergleichen. App-Icon-Datei, tatsächliches Rendering und Betriebssystem-Cache separat unterscheiden. Die Prüfung umfasst tatsächlich sichtbare Rahmenabmessungen, mittige Ausrichtung und Abstände; Reparatur erst nach gemessenem Unterschied.
+- Diese Größenkontrolle gilt ab sofort für neue Icons. Die vollständige Vermessung und Angleichung bereits installierter Icons ist ausdrücklich ein späteres Arbeitspaket nach Abschluss der funktionalen Family-Abnahme; jetzt keine Änderungen an installierten Icons oder Produktbuilds dafür.
+
+## 6. Abnahme
 
 - Originale der sechs Kernprogramme sind unverändert und die drei Zusatzwerkzeuge sind in ihrer eigenen Reihe erkennbar.
 - Die neue Grafik entspricht der Layout-, Farbrahmen- und Monogramm-Vorlage.
