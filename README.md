@@ -20,15 +20,15 @@
   <sub>Kira Audio MIDI Studio · in Entwicklung</sub>
 </p>
 
-**KiraBridge – die Brücke zwischen deiner Sprache und deinen Programmen.**
+**KiraBridge – die Brücke zwischen deiner Sprache, deinem Computer und dem Web.**
 
-KiraBridge setzt auf eine eigens entwickelte Technologie für schnelle, direkte App-Steuerung. Statt sich allein auf simulierte Mausklicks zu verlassen, verbindet sie mehrere Bedienwege über App- und Website-Karten und wählt für unterstützte Funktionen einen geeigneten direkten Weg. Erste praktische Tests zeigen, dass solche direkten Programmzugriffe sehr schnell sein können.
+KiraBridge setzt auf eine eigens entwickelte Technologie für schnelle, zuverlässige App- und Webseitensteuerung. Statt sich allein auf simulierte Mausklicks zu verlassen, verbindet sie verschiedene Bedienwege über App- und Website-Karten. So kann sie für unterstützte Funktionen einen geeigneten direkten Weg wählen. Erste praktische Tests zeigen, dass solche Programmzugriffe sehr schnell sein können.
 
-**Du sagst, was du erledigen möchtest. Deine KI arbeitet mit deinen Programmen, Projekten und Werkzeugen.**
+**Von der ersten Idee bis zum Ergebnis – alles per Sprache.**
 
-Die KiraBridge Family verbindet sechs eigenständige Anwendungen zu einer gemeinsamen Arbeitsumgebung. Du kannst mit deiner KI sprechen oder schreiben, Aufgaben vorbereiten, Informationen wiederfinden und mehrere KI-Assistenten zusammenarbeiten lassen, ohne jedes Fenster und jeden einzelnen Arbeitsschritt selbst bedienen zu müssen.
+Du erzählst deiner KI, was dir gerade durch den Kopf geht. ThreadDesk hält deine Ideen, Entscheidungen und Aufgaben fest, damit nichts im Gespräch verloren geht. Deine KI kann Programme bedienen, im Web navigieren, Informationen zusammentragen und Aufgaben an mehrere Agenten verteilen. Deren Ergebnisse fließen zurück ins richtige Projekt, wo du jederzeit weiterarbeiten kannst.
 
-Die Idee ist einfach: Jede App hat ihre eigene Aufgabe. Zusammen sollen sie einen Arbeitsauftrag vom ersten Gedanken bis zum nachvollziehbaren Ergebnis begleiten.
+Die KiraBridge Family bringt zusammen, wofür du sonst viele getrennte Dienste brauchst: Projektgedächtnis, Agentenarbeit, Passworttresor, Kostenkontrolle und nachvollziehbare Ergebnisse. Sechs eigenständige Programme bilden dafür eine gemeinsame Arbeitsumgebung. Die vollständige Zusammenarbeit bis hin zu Agenten auf deinem eigenen Server wird derzeit praktisch erprobt.
 
 ## Was gehört zur Family?
 
@@ -55,7 +55,9 @@ Dabei gehen wir einen anderen Weg als eine reine Maussteuerung: App Atlas und We
 
 Stell dir vor, du möchtest eine neue Idee umsetzen. Du beschreibst sie deiner KI. ThreadDesk hält das Vorhaben fest, KirOS stellt die passenden KI-Sitzungen bereit, TollGate kontrolliert das Budget, und 4AllPass soll den berechtigten Zugang zu benötigten Diensten ermöglichen. KiraBridge verbindet die einzelnen Schritte; Agent Authority hält die Nachweise fest.
 
-Das ist das gemeinsame Zielbild. Es wird bereits praktisch erprobt, aber noch nicht jeder Schritt der vollständigen Kette ist für alle Plattformen abgenommen.
+Agenten sollen auch auf deinem eigenen Server weiterarbeiten können, während du etwas anderes machst. Ihre Rückmeldungen, Zwischenergebnisse und offenen Fragen gehören direkt in ThreadDesk. Der **Hausmeister** ist eine ergänzende KI-Rolle: Er soll den Überblick behalten, offene Arbeit erkennen und die Projektablage sorgfältig aufräumen, damit du nicht selbst hinter jedem Arbeitsschritt herräumen musst.
+
+Das ist das gemeinsame Zielbild. Viele Bausteine werden bereits praktisch erprobt; der vollständige Serverbetrieb, die automatische Rückmeldung und der Hausmeister sind noch nicht durchgängig abgenommen.
 
 ## Kiras Showbox
 
