@@ -14,6 +14,16 @@
   <a href="https://github.com/landjunge/AgentAuthority#readme" title="Agent Authority"><img src="https://raw.githubusercontent.com/landjunge/AgentAuthority/1a1bc43b86ff713195549040d41ae2e3a5866064/assets/readme/normalized/Agent-Authority-large.svg" alt="Agent Authority" width="88" height="88"></a>
 </p>
 
+<p align="center"><sub>Eigenständige Zusatzprojekte</sub><br>
+  <a href="https://github.com/landjunge/BlockDesign#readme" title="BlockDesign"><img src="https://raw.githubusercontent.com/landjunge/BlockDesign/main/assets/readme/normalized/BlockDesign-large.svg" alt="BlockDesign" width="48" height="48"></a>
+  &nbsp;
+  <sub>Kira Audio MIDI Studio · in Entwicklung</sub>
+</p>
+
+**KiraBridge – die Brücke zwischen deiner Sprache und deinen Programmen.**
+
+KiraBridge setzt auf eine eigens entwickelte Technologie für schnelle, direkte App-Steuerung. Statt sich allein auf simulierte Mausklicks zu verlassen, verbindet sie mehrere Bedienwege über App- und Website-Karten und wählt für unterstützte Funktionen einen geeigneten direkten Weg. Erste praktische Tests zeigen, dass solche direkten Programmzugriffe sehr schnell sein können.
+
 **Du sagst, was du erledigen möchtest. Deine KI arbeitet mit deinen Programmen, Projekten und Werkzeugen.**
 
 Die KiraBridge Family verbindet sechs eigenständige Anwendungen zu einer gemeinsamen Arbeitsumgebung. Du kannst mit deiner KI sprechen oder schreiben, Aufgaben vorbereiten, Informationen wiederfinden und mehrere KI-Assistenten zusammenarbeiten lassen, ohne jedes Fenster und jeden einzelnen Arbeitsschritt selbst bedienen zu müssen.
