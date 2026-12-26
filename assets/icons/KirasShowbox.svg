@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="KirasShowbox">
+<title>KirasShowbox</title>
+<defs>
+ <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#716a82"/><stop offset=".45" stop-color="#272538"/><stop offset="1" stop-color="#13121e"/></linearGradient>
+ <radialGradient id="face" cx=".35" cy=".2" r=".9"><stop stop-color="#413653"/><stop offset=".7" stop-color="#181b2d"/><stop offset="1" stop-color="#0c101c"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffedc5"/><stop offset=".55" stop-color="#ffc367"/><stop offset="1" stop-color="#ef8e4d"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4c3b66"/><stop offset="1" stop-color="#17243a"/></linearGradient>
+</defs>
+<rect x="17" y="24" width="222" height="214" rx="43" fill="#06090d" opacity=".5"/>
+<rect x="16" y="17" width="224" height="222" rx="43" fill="url(#frame)" stroke="#85808f" stroke-width="1.25"/>
+<rect x="23" y="24" width="210" height="208" rx="36" fill="url(#face)" stroke="#080f18" stroke-width="2"/>
+<rect x="42" y="53" width="172" height="120" rx="15" fill="url(#screen)" stroke="#a795ba" stroke-width="2.5"/>
+<rect x="53" y="64" width="150" height="98" rx="8" fill="#111a2b" stroke="#655d85" stroke-width="2"/>
+<g fill="url(#gold)" opacity=".8"><circle cx="47" cy="73" r="2"/><circle cx="47" cy="88" r="2"/><circle cx="47" cy="103" r="2"/><circle cx="47" cy="118" r="2"/><circle cx="47" cy="133" r="2"/><circle cx="47" cy="148" r="2"/><circle cx="209" cy="73" r="2"/><circle cx="209" cy="88" r="2"/><circle cx="209" cy="103" r="2"/><circle cx="209" cy="118" r="2"/><circle cx="209" cy="133" r="2"/><circle cx="209" cy="148" r="2"/></g>
+<circle cx="128" cy="113" r="34" fill="#3c3048" stroke="url(#gold)" stroke-width="3"/>
+<path d="M118 91L149 113L118 135Z" fill="url(#gold)" stroke="#f8dca6" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M177 78l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#e1c4ff"/>
+<g stroke-linecap="round"><path d="M61 191H195" stroke="#605b75" stroke-width="4"/><path d="M61 191H137" stroke="url(#gold)" stroke-width="4"/><circle cx="137" cy="191" r="6" fill="#ffd69a"/></g>
+<g fill="#c6a9ec"><circle cx="81" cy="207" r="3"/><circle cx="96" cy="207" r="3"/><circle cx="111" cy="207" r="3"/></g>
+<path d="M159 205h22" stroke="#bca8d2" stroke-width="3" stroke-linecap="round"/>
+</svg>
