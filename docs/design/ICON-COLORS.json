@@ -1,0 +1,113 @@
+{
+  "schema": "kirabridge-family-icon-colors-v1",
+  "approved": "2026-12-26",
+  "source": "https://github.com/landjunge/KiraBridge-Family/blob/main/docs/design/ICON-COLORS.json",
+  "design": "https://github.com/landjunge/KiraBridge-Family/blob/main/docs/ICON-DESIGN.md",
+  "coreSource": "https://github.com/landjunge/ThreadDesk/blob/main/docs/contracts/readme-header-v1.json",
+  "rule": "Use these exact values for new assets; existing approved core raster icons and wordmarks remain authoritative and unchanged. Do not silently substitute or infer colors from names.",
+  "commonWordmark": {
+    "darkNeutral": "#ffffff",
+    "lightNeutral": "#17191f",
+    "lightAccentOutline": "#17191f"
+  },
+  "companionCommon": {
+    "background": "#060606",
+    "wireframe": "#e9e9e9",
+    "wireframeOpacity": 0.76,
+    "firstMonogramFill": "#fafafa",
+    "firstMonogramOutline": "product.iconAccent",
+    "secondMonogramFill": "product.iconAccent",
+    "secondMonogramOutline": "#ffffff",
+    "frameColor": "product.frameColor",
+    "secondaryFrameOpacity": 0.65,
+    "shadow": "#000000",
+    "shadowOpacity": 0.75
+  },
+  "products": [
+    {
+      "name": "KiraBridge",
+      "repository": "KiraBridge",
+      "line": "core",
+      "brandAccent": "#fc63ad",
+      "wordmarkAccent": "#fc63ad",
+      "frameColor": "#fc63ad",
+      "iconColorSource": "Approved original dark PNG; preserve exact image pixels. Listed brand/frame values are metadata, not permission to recolor the original."
+    },
+    {
+      "name": "ThreadDesk",
+      "repository": "ThreadDesk",
+      "line": "core",
+      "brandAccent": "#b99cff",
+      "wordmarkAccent": "#b99cff",
+      "frameColor": "#ad8afa",
+      "iconColorSource": "Approved original dark PNG; preserve exact image pixels. Listed brand/frame values are metadata, not permission to recolor the original."
+    },
+    {
+      "name": "4AllPass",
+      "repository": "4AllPass",
+      "line": "core",
+      "brandAccent": "#6be4f2",
+      "wordmarkAccent": "#6be4f2",
+      "frameColor": "#6be4f2",
+      "iconColorSource": "Approved original dark PNG; preserve exact image pixels. Listed brand/frame values are metadata, not permission to recolor the original."
+    },
+    {
+      "name": "TollGate",
+      "repository": "TollGate",
+      "line": "core",
+      "brandAccent": "#e77745",
+      "wordmarkAccent": "#e77745",
+      "frameColor": "#eea257",
+      "iconColorSource": "Approved original dark PNG; preserve exact image pixels. Listed brand/frame values are metadata, not permission to recolor the original."
+    },
+    {
+      "name": "Agent Authority",
+      "repository": "AgentAuthority",
+      "line": "core",
+      "brandAccent": "#3b78fc",
+      "wordmarkAccent": "#3b78fc",
+      "frameColor": "#3b78fc",
+      "iconColorSource": "Approved original dark PNG; preserve exact image pixels. Listed brand/frame values are metadata, not permission to recolor the original."
+    },
+    {
+      "name": "KirOS",
+      "repository": "KirOS",
+      "line": "core",
+      "brandAccent": "#4fe08e",
+      "wordmarkAccent": "#4fe08e",
+      "frameColor": "#4fe08e",
+      "iconColorSource": "Approved original dark PNG; preserve exact image pixels. Listed brand/frame values are metadata, not permission to recolor the original."
+    },
+    {
+      "name": "BlockDesign",
+      "repository": "BlockDesign",
+      "line": "companion",
+      "iconAccent": "#ecc443",
+      "frameColor": "#ecc443",
+      "monogramAccent": "#ecc443",
+      "existingWordmarkAccent": "#ebc33f",
+      "originalIconBrandAccent": "#ebc33f",
+      "iconMaster": "assets/icons/addons/BlockDesign.svg"
+    },
+    {
+      "name": "Kira Audio MIDI Studio",
+      "repository": "KiraAudioMIDIStudio",
+      "line": "companion",
+      "iconAccent": "#51d7bf",
+      "frameColor": "#51d7bf",
+      "monogramAccent": "#51d7bf",
+      "futureWordmarkAccent": "#51d7bf",
+      "iconMaster": "assets/icons/addons/KiraAudioMIDIStudio.svg"
+    },
+    {
+      "name": "KirasShowbox",
+      "repository": "KirasShowbox",
+      "line": "companion",
+      "iconAccent": "#f45761",
+      "frameColor": "#f45761",
+      "monogramAccent": "#f45761",
+      "futureWordmarkAccent": "#f45761",
+      "iconMaster": "assets/icons/addons/KirasShowbox.svg"
+    }
+  ]
+}
