@@ -14,10 +14,12 @@
   <a href="https://github.com/landjunge/AgentAuthority#readme" title="Agent Authority"><img src="https://raw.githubusercontent.com/landjunge/AgentAuthority/1a1bc43b86ff713195549040d41ae2e3a5866064/assets/readme/normalized/Agent-Authority-large.svg" alt="Agent Authority" width="88" height="88"></a>
 </p>
 
-<p align="center"><sub>Eigenständige Zusatzprojekte</sub><br>
+<p align="center"><sub>Eigenständige Zusatzwerkzeuge</sub><br>
   <a href="https://github.com/landjunge/BlockDesign#readme" title="BlockDesign"><img src="https://raw.githubusercontent.com/landjunge/BlockDesign/main/assets/readme/normalized/BlockDesign-large.svg" alt="BlockDesign" width="48" height="48"></a>
   &nbsp;
   <a href="#weitere-eigenständige-projekte" title="Kira Audio MIDI Studio"><img src="assets/icons/KiraAudioMIDIStudio.svg" alt="Kira Audio MIDI Studio" width="48" height="48"></a>
+  &nbsp;
+  <a href="https://github.com/landjunge/KirasShowbox#readme" title="KirasShowbox"><img src="assets/icons/KirasShowbox.svg" alt="KirasShowbox" width="48" height="48"></a>
 </p>
 
 **KiraBridge – die Brücke zwischen deiner Sprache, deinem Computer und dem Web.**
@@ -61,7 +63,9 @@ Das ist das gemeinsame Zielbild. Viele Bausteine werden bereits praktisch erprob
 
 ## Kiras Showbox
 
-**[Kiras Showbox](https://github.com/landjunge/KirasShowbox)** ist das gemeinsame Präsentations- und Hilfemodul der Family. Es soll die Anwendungen mit kleinen Filmchen, Demos, wechselnden Tipps, aktuellen Family-News und kontextbezogener Aktivhilfe lebendiger und verständlicher machen. Die Einbindung und Prüfung in allen sechs Apps ist in Arbeit.
+**[Kiras Showbox](https://github.com/landjunge/KirasShowbox)** ist ein eigenständig nutzbarer Webplayer für Präsentationen, Animationen, kurze Filmchen und andere Inhalte. Du kannst eigene Inhalte gestalten, im Browser zeigen oder in deine Website und deine Programme einbetten, unabhängig von KiraBridge. Wie du deine Showbox einsetzt, entscheidest du selbst. Ein [Webplayer und Market](https://showbox.netzwerkpunkt.de/) sowie ein lokales Beispiel stehen separat zur Verfügung.
+
+Innerhalb der sechs Family-Apps ist die Showbox zugleich das gemeinsame Präsentations- und Hilfemodul: kleine Filme, Demos, wechselnde Tipps, Family-News und kontextbezogene Aktivhilfe. Die neue Integration wird derzeit geprüft.
 
 ## Ausprobieren und mitmachen
 
@@ -76,9 +80,11 @@ Du möchtest beitragen? Neue App-Karten, Website-Karten, Fehlerberichte und nach
 - **[BlockDesign](https://github.com/landjunge/BlockDesign):** Ein lokaler visueller Editor, mit dem du aus frei angeordneten Blöcken, Ebenen und Skizzen Ideen für Webseiten und Oberflächen entwickelst. Projekte, Entwürfe und Verlauf bleiben auf deinem Rechner. KI-gestützte Bearbeitung ist experimentell; Sprachsteuerung und Website-Export sind geplant.
 - **Kira Audio MIDI Studio:** Die modulare Schaltzentrale für dein Musikstudio auf iPad und Mac. Ziel ist eine virtuelle Patchbay, mit der du Instrumente, Synthesizer, MIDI-Geräte, Mixer und Controller miteinander verbindest und über eine gemeinsame Oberfläche steuerst. Eigene Geräteszenen und Live-Workflows sollen das Studio flexibel machen. Eigenständiges Projekt in Entwicklung.
 
-Beide sind Zusatzprojekte, nicht Bestandteil des sechsteiligen Family-Kerns.
+Zusammen mit der eigenständig nutzbaren [Kiras Showbox](#kiras-showbox) ergänzen beide die Family. Sie sind keine zusätzlichen Kernprogramme.
 
 ## Für Entwickler
+
+Die eigenständigen Entwicklungswerkzeuge [App Atlas](https://github.com/landjunge/KiraBridge-App-Atlas-Public) (Bedienkarten erstellen und prüfen) und [App Adapters](https://github.com/landjunge/KiraBridge-App-Adapters-Public) (gemeinsame plattformübergreifende Schnittstellenbibliothek) können auch separat aus dem Quellcode genutzt werden. Sie sind technische Bausteine, keine weiteren Endnutzer-Apps.
 
 - [Aktueller Quellstand und technischer Plattform-Audit](docs/PLATTFORM-AUDIT.md)
 - [Gemeinsame Architekturentscheidungen](decisions/README.md)
