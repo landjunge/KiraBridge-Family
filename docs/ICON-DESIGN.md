@@ -8,6 +8,8 @@
 - **Eigenständiges Zusatzwerkzeug:** separat nutzbare Anwendung, die zur Family gehört – aktuell BlockDesign, Kira Audio MIDI Studio und KirasShowbox. Neue Zusatztools übernehmen die unten festgelegte zweite Linie.
 - **Entwicklungswerkzeug oder Bibliothek:** z. B. App Atlas und App Adapters. Separat in der Entwicklerübersicht aufführen; nicht automatisch als Endnutzerprodukt oder zusätzliches Family-Kernprodukt darstellen.
 
+Die exakten maschinenlesbaren Farbrollen stehen in [ICON-COLORS.json](design/ICON-COLORS.json). Jedes der neun Produktrepos enthält zusätzlich die passende lokale Datei `docs/design/FAMILY-ICON-COLORS.json`. Unterschiedliche bestehende Marken- und Rahmenfarben beschreiben die Originale; sie sind keine Aufforderung zur Farbangleichung.
+
 ## 2. Gemeinsame Formensprache
 
 - Schwarzer Innenbereich mit einem weißen bis silberfarbenen räumlichen Drahtgitter; das Gitter wird auf den Rahmen begrenzt. Es darf das Monogramm nicht verdecken.
