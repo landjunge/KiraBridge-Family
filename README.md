@@ -73,8 +73,8 @@ Du möchtest beitragen? Neue App-Karten, Website-Karten, Fehlerberichte und nach
 
 ## Weitere eigenständige Projekte
 
-- **[BlockDesign](https://github.com/landjunge/BlockDesign):** Sprachgesteuerter Layout-Editor.
-- **Kira Audio MIDI Studio:** Eigenständiges Audio-/MIDI-Studio für iPad und macOS (in Entwicklung).
+- **[BlockDesign](https://github.com/landjunge/BlockDesign):** Ein lokaler visueller Editor, mit dem du aus frei angeordneten Blöcken, Ebenen und Skizzen Ideen für Webseiten und Oberflächen entwickelst. Projekte, Entwürfe und Verlauf bleiben auf deinem Rechner. KI-gestützte Bearbeitung ist experimentell; Sprachsteuerung und Website-Export sind geplant.
+- **Kira Audio MIDI Studio:** Die modulare Schaltzentrale für dein Musikstudio auf iPad und Mac. Ziel ist eine virtuelle Patchbay, mit der du Instrumente, Synthesizer, MIDI-Geräte, Mixer und Controller miteinander verbindest und über eine gemeinsame Oberfläche steuerst. Eigene Geräteszenen und Live-Workflows sollen das Studio flexibel machen. Eigenständiges Projekt in Entwicklung.
 
 Beide sind Zusatzprojekte, nicht Bestandteil des sechsteiligen Family-Kerns.
 
