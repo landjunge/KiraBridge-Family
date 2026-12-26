@@ -90,4 +90,5 @@ Die eigenständigen Entwicklungswerkzeuge [App Atlas](https://github.com/landjun
 - [Gemeinsame Architekturentscheidungen](decisions/README.md)
 - [Verbindliche Icon- und Designvorgaben](docs/ICON-DESIGN.md)
 - [Gemeinsames UI-Schema und spätere Header-Erweiterung](docs/UI-DESIGN.md)
+- [Gemeinsame README-Mediengalerien](docs/README-MEDIA.md)
 - [Einstieg für KI-Assistenten](AGENTS.md)
