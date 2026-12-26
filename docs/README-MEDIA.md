@@ -18,4 +18,15 @@
 - Produktrepo: Originalbilder und Thumbnails in einem festen, eindeutig benannten Medienordner (z. B. `assets/readme/screenshots/`), Version/Commit und Ansicht nachvollziehbar benennen; Bilder im zentralen Family-README über die geprüften Quellen einbinden. Wenn eine Ansicht verändert wurde, gezielt das betreffende Bild aktualisieren.
 - Neuen Medienblock im gemeinsamen README-Kopfstandard bzw. Generator als stabilen Slotschnitt festlegen, damit ein späteres Header-Update die Bilder nicht entfernt. Vor Veröffentlichung Links, Vorschaubilder, vollständige Originale und tatsächlich abgebildeten Stand kontrollieren.
 
-Aktuell sind die Aufnahmen noch nicht fertig. Die Showbox-Integration muss vor der Screenshot-Galerie aus dem tatsächlichen installierten Stand abgenommen sein. Diese Vorgabe erfordert allein keinen Produktbuild.
+Daniel hat am 26.12.2026 die Veröffentlichung der tatsächlich installierten, datenschutzgeprüften Iststand-Bilder ausdrücklich freigegeben. Diese erste Galerie ist **keine finale UI- oder Showbox-Abnahme**; sie wird nach den Korrekturen aktualisiert. Die Design- und Qualitätsanforderungen oben bleiben für die Endfassung verbindlich. Diese Vorgabe erfordert allein keinen Produktbuild.
+
+## Aktuell veröffentlichte Iststand-Ansichten
+
+| Produkt | Installierter Stand | Verfügbare Ansichten |
+|---|---|---|
+| KiraBridge | — | folgen |
+| ThreadDesk | — | folgen |
+| KirOS | 0.8.0rc91 (735825b) | Teamübersicht |
+| 4AllPass | — | folgen |
+| TollGate | 1.0.12 (07168997) | Kosten, Verbrauch, Budget, Vergleich |
+| Agent Authority | 0.1.0 (build 3) | Übersicht, Aktionen, Nachweise, Graph |

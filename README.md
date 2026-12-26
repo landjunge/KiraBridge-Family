@@ -22,6 +22,58 @@
   <a href="https://github.com/landjunge/KirasShowbox#readme" title="KirasShowbox"><img src="assets/icons/addons/KirasShowbox.svg" alt="KirasShowbox" width="48" height="48"></a>
 </p>
 
+<!-- README-MEDIA:START -->
+## Einblicke
+
+Echte macOS-Aufnahmen vom 26. Dezember 2026. Ein Klick öffnet das Original in voller Größe. Die Bilder werden bei UI-Updates ersetzt.
+
+### KiraBridge
+
+_Weitere Aufnahmen der aktuellen Oberfläche folgen._
+
+### ThreadDesk
+
+_Datenschutzgeprüfte Aufnahmen mit Beispieldaten, einschließlich Graph, folgen._
+
+### KirOS
+
+_macOS 0.8.0 RC91 · leere Teamübersicht; weitere Sitzungsansichten folgen._
+
+<p align="center">
+  <a href="assets/readme/media/kiros-01-overview.png" title="Teamübersicht"><img src="assets/readme/media/kiros-01-overview.png" alt="Teamübersicht" width="220"></a>
+</p>
+
+Weitere Ansichten werden ergänzt.
+
+### 4AllPass
+
+_Aufnahmen aus einem Beispieltresor folgen; keine privaten Tresordaten werden gezeigt._
+
+### TollGate
+
+_macOS 1.0.12 · Modellkatalog; Ansichten ohne private Kosten- oder Budgetdaten._
+
+<p align="center">
+  <a href="assets/readme/media/tollgate-01-cost.png" title="Kosten"><img src="assets/readme/media/tollgate-01-cost.png" alt="Kosten" width="220"></a>
+  <a href="assets/readme/media/tollgate-02-usage.png" title="Verbrauch"><img src="assets/readme/media/tollgate-02-usage.png" alt="Verbrauch" width="220"></a>
+  <a href="assets/readme/media/tollgate-03-budget.png" title="Budget"><img src="assets/readme/media/tollgate-03-budget.png" alt="Budget" width="220"></a>
+  <a href="assets/readme/media/tollgate-04-compare.png" title="Vergleich"><img src="assets/readme/media/tollgate-04-compare.png" alt="Vergleich" width="220"></a>
+</p>
+
+### Agent Authority
+
+_macOS 0.1.0 · synthetische Beispieldaten (50 Agenten); aktueller installierter Iststand._
+
+<p align="center">
+  <a href="assets/readme/media/agentauthority-01-overview.png" title="Übersicht"><img src="assets/readme/media/agentauthority-01-overview.png" alt="Übersicht" width="220"></a>
+  <a href="assets/readme/media/agentauthority-02-actions.png" title="Aktionen"><img src="assets/readme/media/agentauthority-02-actions.png" alt="Aktionen" width="220"></a>
+  <a href="assets/readme/media/agentauthority-03-evidence.png" title="Nachweise"><img src="assets/readme/media/agentauthority-03-evidence.png" alt="Nachweise" width="220"></a>
+  <a href="assets/readme/media/agentauthority-04-graph.png" title="Graph"><img src="assets/readme/media/agentauthority-04-graph.png" alt="Graph" width="220"></a>
+</p>
+
+<!-- README-MEDIA:END -->
+
+
 **KiraBridge – die Brücke zwischen deiner Sprache, deinem Computer und dem Web.**
 
 KiraBridge setzt auf eine eigens entwickelte Technologie für schnelle, zuverlässige App- und Webseitensteuerung. Statt sich allein auf simulierte Mausklicks zu verlassen, verbindet sie verschiedene Bedienwege über App- und Website-Karten. So kann sie für unterstützte Funktionen einen geeigneten direkten Weg wählen. Erste praktische Tests zeigen, dass solche Programmzugriffe sehr schnell sein können.
