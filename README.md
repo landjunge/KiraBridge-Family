@@ -58,14 +58,7 @@ _Aufnahmen aus einem Beispieltresor folgen; keine privaten Tresordaten werden ge
 
 ### TollGate
 
-_macOS 1.0.12 · Modellkatalog; Ansichten ohne private Kosten- oder Budgetdaten._
-
-<p align="center">
-  <a href="assets/readme/media/tollgate-01-cost.png" title="Kosten"><img src="assets/readme/media/tollgate-01-cost.png" alt="Kosten" width="220"></a>
-  <a href="assets/readme/media/tollgate-02-usage.png" title="Verbrauch"><img src="assets/readme/media/tollgate-02-usage.png" alt="Verbrauch" width="220"></a>
-  <a href="assets/readme/media/tollgate-03-budget.png" title="Budget"><img src="assets/readme/media/tollgate-03-budget.png" alt="Budget" width="220"></a>
-  <a href="assets/readme/media/tollgate-04-compare.png" title="Vergleich"><img src="assets/readme/media/tollgate-04-compare.png" alt="Vergleich" width="220"></a>
-</p>
+_Aktuelle Aufnahmen der neuen nativen macOS-Oberfläche folgen._
 
 ### Agent Authority
 
