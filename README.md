@@ -100,7 +100,11 @@ Die KiraBridge Family bringt zusammen, wofür du sonst viele getrennte Dienste b
 | **[KirOS](https://github.com/landjunge/KirOS)** | Deine Arbeitsumgebung für KI-Agenten. Mehrere Assistenten wie Codex und Claude bekommen eigene Sitzungen, sichtbare Aufgaben und Rollen. |
 | **[4AllPass](https://github.com/landjunge/4AllPass)** | Dein Tresor für Passwörter, API-Schlüssel und Zugänge. Die sichere Nutzung von Zugangsdaten durch die übrigen Family-Apps ist ein zentrales Entwicklungsziel. |
 | **[TollGate](https://github.com/landjunge/TollGate)** | Überblick über KI-Anbieter, Modelle und Kosten. Budgets sollen dir helfen, die Kosten deiner KI-Arbeit kontrollierbar zu halten. |
-| **[Agent Authority](https://github.com/landjunge/AgentAuthority)** | Macht nachvollziehbar, was KI-Agenten tun, welche Berechtigungen sie nutzen und welche Ergebnisse tatsächlich belegt sind. |
+| **[Agent Authority](https://github.com/landjunge/AgentAuthority)** | Entstand aus der Forschung, wie mehrere einzeln harmlose Agentenhandlungen gemeinsam gefährlich werden können und mit wie wenigen Daten dies erkennbar ist. Daraus entwickelte sich ein datensparsamer, rein lesender Beobachter; seine Wirksamkeit in realen Abläufen wird noch geprüft. |
+
+### Warum Agent Authority einen anderen Ansatz verfolgt
+
+Die Forschungsfrage war, ob mehrere für sich harmlose, erlaubte Handlungen verschiedener KI-Agenten zusammen ein gefährliches oder verbotenes Ergebnis erzeugen können. Statt zunächst möglichst viele Ablaufdaten zu sammeln, untersuchte das Projekt, wie wenig Information zur Erkennung solcher Zusammenhänge nötig ist. Erst im Verlauf dieser Forschung entwickelte sich das Monitoring als praktische Anwendung. Erste modellierte Laborversuche sind dokumentiert, ein zuverlässiger Nachweis im realen Einsatz steht noch aus. [Forschungsansatz und Ergebnisse bei Agent Authority](https://github.com/landjunge/AgentAuthority#readme).
 
 ## Wie kann ich die Family einsetzen?
 
