@@ -5,7 +5,7 @@
 ## Anordnung
 
 - Unmittelbar nach der Family-Icon-Reihe bzw. der Zusatztool-Reihe, vor dem restlichen README-Inhalt. Den übrigen freigegebenen README-Kopf und die erklärenden Texte erhalten.
-- Standardumfang pro App: **vier echte Screenshots aus vier unterschiedlichen Menüansichten**. Keine vier beinahe identischen Bilder. Kurzer verständlicher Name jedes sichtbaren Bereichs.
+- Standardumfang pro App: **vier echte Screenshots aus vier unterschiedlichen Menüansichten**. Keine vier beinahe identischen Bilder. Jede Aufnahme zeigt echte, aussagekräftige Inhalte im Hauptbereich und in den für die jeweilige Ansicht vorgesehenen Seitenbereichen; keine leeren Rahmen oder Platzhalter als Produktansicht. Kurzer verständlicher Name jedes sichtbaren Bereichs.
 - Kompakte, gleich große Thumbnails, als zusammengehörige Gruppe; beim Anklicken vollständiges Original in guter Auflösung. Keine halbseitigen Einzelbilder. Auf schmalen Bildschirmen dürfen die vier Vorschauen sinnvoll umbrechen.
 - Ergänzende Filmchen als kleine beschriftete Vorschau mit Link zu einem tatsächlich verfügbaren Film; im selben Medienblock, nicht in der ganzen README verteilt. Kein Autoplay auf GitHub voraussetzen.
 - Dieselben Bilder in der deutschen und englischen README, passende Bildbeschriftungen je Sprache. Zentrale Family-Galerie bietet einen Gesamtblick mit den lokalen Produkt-Galerien als weiterführende Links.
@@ -28,5 +28,5 @@ Daniel hat am 26.12.2026 die Veröffentlichung der tatsächlich installierten, d
 | ThreadDesk | 0.2.2 · separate installierte Backend-Webansicht | Arbeitsbereich, Graph, Wissenspool, Sicherung und Wiederherstellung (synthetische Demo) |
 | KirOS | 0.8.0rc91 (735825b) | Teamübersicht |
 | 4AllPass | — | folgen |
-| TollGate | 1.0.12 (07168997) | Kosten, Verbrauch, Budget, Vergleich |
+| TollGate | neue native macOS-Oberfläche | alte Galerie am 28.12.2026 zurückgezogen; aktuelle befüllte Ansichten folgen |
 | Agent Authority | 0.1.0 (build 3) | Übersicht, Aktionen, Nachweise, Graph |
