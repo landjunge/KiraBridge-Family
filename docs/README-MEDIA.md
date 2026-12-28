@@ -25,7 +25,7 @@ Daniel hat am 26.12.2026 die Veröffentlichung der tatsächlich installierten, d
 | Produkt | Installierter Stand | Verfügbare Ansichten |
 |---|---|---|
 | KiraBridge | — | folgen |
-| ThreadDesk | 0.2.2 · separate installierte Backend-Webansicht | Arbeitsbereich, Graph, Wissenspool, Sicherung und Wiederherstellung (synthetische Demo) |
+| ThreadDesk | 0.2.2 · native macOS-App und ältere Backend-Webansichten | Native befüllte Arbeitsbereichsansicht (28.12.2026), weitere drei Web-Demos bis zu nativen Ersatzbildern |
 | KirOS | — | leere Teamübersicht am 28.12.2026 zurückgezogen; befüllte Beispielansichten folgen |
 | 4AllPass | — | folgen |
 | TollGate | neue native macOS-Oberfläche | alte Galerie am 28.12.2026 zurückgezogen; aktuelle befüllte Ansichten folgen |
