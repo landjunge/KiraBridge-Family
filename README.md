@@ -44,13 +44,7 @@ _ThreadDesk 0.2.2 · separate Webansichten aus dem tatsächlich installierten Ba
 
 ### KirOS
 
-_macOS 0.8.0 RC91 · leere Teamübersicht; weitere Sitzungsansichten folgen._
-
-<p align="center">
-  <a href="assets/readme/media/kiros-01-overview.png" title="Teamübersicht"><img src="assets/readme/media/kiros-01-overview.png" alt="Teamübersicht" width="220"></a>
-</p>
-
-Weitere Ansichten werden ergänzt.
+_Aktuelle Aufnahmen mit befüllten Beispielteams und Sitzungen folgen._
 
 ### 4AllPass
 
