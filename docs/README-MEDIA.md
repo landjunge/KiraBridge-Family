@@ -26,7 +26,7 @@ Daniel hat am 26.12.2026 die Veröffentlichung der tatsächlich installierten, d
 |---|---|---|
 | KiraBridge | — | folgen |
 | ThreadDesk | 0.2.2 · separate installierte Backend-Webansicht | Arbeitsbereich, Graph, Wissenspool, Sicherung und Wiederherstellung (synthetische Demo) |
-| KirOS | 0.8.0rc91 (735825b) | Teamübersicht |
+| KirOS | — | leere Teamübersicht am 28.12.2026 zurückgezogen; befüllte Beispielansichten folgen |
 | 4AllPass | — | folgen |
 | TollGate | neue native macOS-Oberfläche | alte Galerie am 28.12.2026 zurückgezogen; aktuelle befüllte Ansichten folgen |
 | Agent Authority | 0.1.0 (build 3) | Übersicht, Aktionen, Nachweise, Graph |
