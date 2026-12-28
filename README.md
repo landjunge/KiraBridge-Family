@@ -25,7 +25,7 @@
 <!-- README-MEDIA:START -->
 ## Einblicke
 
-Echte macOS-Aufnahmen vom 26. Dezember 2026. Ein Klick öffnet das Original in voller Größe. Die Bilder werden bei UI-Updates ersetzt.
+Aufnahmen der laufenden Anwendungen vom 26. und 28. Dezember 2026. Ein Klick öffnet das Original in voller Größe. Die Bilder werden bei UI-Updates ersetzt.
 
 ### KiraBridge
 
@@ -33,10 +33,10 @@ _Weitere Aufnahmen der aktuellen Oberfläche folgen._
 
 ### ThreadDesk
 
-_ThreadDesk 0.2.2 · separate Webansichten aus dem tatsächlich installierten Backend, mit isoliertem synthetischem Demo-Arbeitsbereich. Keine nativen Fensteraufnahmen._
+_ThreadDesk 0.2.2 · native Arbeitsbereichsansicht vom 28. Dezember 2026 mit isolierten synthetischen Beispieldaten. Die weiteren drei Vorschauen sind ältere Backend-Webansichten; native Ersatzbilder folgen._
 
 <p align="center">
-  <a href="assets/readme/media/threaddesk-01-workspace-webdemo.png" title="Arbeitsbereich"><img src="assets/readme/media/threaddesk-01-workspace-webdemo.png" alt="Arbeitsbereich" width="220"></a>
+  <a href="https://raw.githubusercontent.com/landjunge/ThreadDesk/cd39cfc97ce680714004608838ad91680949498f/assets/readme/media/threaddesk-01-workspace-native-20261228.png" title="Arbeitsbereich"><img src="https://raw.githubusercontent.com/landjunge/ThreadDesk/cd39cfc97ce680714004608838ad91680949498f/assets/readme/media/threaddesk-01-workspace-native-20261228.png" alt="Arbeitsbereich" width="220"></a>
   <a href="assets/readme/media/threaddesk-02-graph-webdemo.png" title="Graph"><img src="assets/readme/media/threaddesk-02-graph-webdemo.png" alt="Graph" width="220"></a>
   <a href="assets/readme/media/threaddesk-03-knowledge-webdemo.png" title="Wissenspool"><img src="assets/readme/media/threaddesk-03-knowledge-webdemo.png" alt="Wissenspool" width="220"></a>
   <a href="assets/readme/media/threaddesk-04-data-webdemo.png" title="Sicherung und Wiederherstellung"><img src="assets/readme/media/threaddesk-04-data-webdemo.png" alt="Sicherung und Wiederherstellung" width="220"></a>
