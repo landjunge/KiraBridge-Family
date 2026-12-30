@@ -1,145 +1,158 @@
+<p align="center"><strong>English</strong> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a></p>
+
 # KiraBridge Family
 
 <p align="center">
-  <a href="https://github.com/landjunge/KiraBridge/blob/main/README.de.md" title="KiraBridge"><img src="https://raw.githubusercontent.com/landjunge/KiraBridge/f9bdd445f73222ecf3db25f27bc4f494c943dc41/assets/readme/normalized/KiraBridge-large.svg" alt="KiraBridge" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/KiraBridge/blob/main/README.md" title="KiraBridge"><img src="https://raw.githubusercontent.com/landjunge/KiraBridge/f9bdd445f73222ecf3db25f27bc4f494c943dc41/assets/readme/normalized/KiraBridge-large.svg" alt="KiraBridge" width="88" height="88"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/ThreadDesk/blob/main/README.de.md" title="ThreadDesk"><img src="https://raw.githubusercontent.com/landjunge/ThreadDesk/e2956f02162c8d0c6215ccb0a34eaeda032ff8dc/assets/readme/normalized/ThreadDesk-large.svg" alt="ThreadDesk" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/ThreadDesk/blob/main/README.md" title="ThreadDesk"><img src="https://raw.githubusercontent.com/landjunge/ThreadDesk/e2956f02162c8d0c6215ccb0a34eaeda032ff8dc/assets/readme/normalized/ThreadDesk-large.svg" alt="ThreadDesk" width="88" height="88"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/KirOS/blob/main/README.de.md" title="KirOS"><img src="https://raw.githubusercontent.com/landjunge/KirOS/2838b771320889048332e6b8564f52fee3f8c2c5/assets/readme/normalized/KirOS-large.svg" alt="KirOS" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/KirOS/blob/main/README.md" title="KirOS"><img src="https://raw.githubusercontent.com/landjunge/KirOS/2838b771320889048332e6b8564f52fee3f8c2c5/assets/readme/normalized/KirOS-large.svg" alt="KirOS" width="88" height="88"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/4AllPass/blob/main/README.de.md" title="4AllPass"><img src="https://raw.githubusercontent.com/landjunge/4AllPass/464e5ad3d717ca3124e71b84e5ae843d71498bb0/assets/readme/normalized/4AllPass-large.svg" alt="4AllPass" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/4AllPass/blob/main/README.md" title="4AllPass"><img src="https://raw.githubusercontent.com/landjunge/4AllPass/464e5ad3d717ca3124e71b84e5ae843d71498bb0/assets/readme/normalized/4AllPass-large.svg" alt="4AllPass" width="88" height="88"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/TollGate/blob/main/README.de.md" title="TollGate"><img src="https://raw.githubusercontent.com/landjunge/TollGate/291b28ddb42ba52a9874e8c181ae1a73fe9b36d3/assets/readme/normalized/TollGate-large.svg" alt="TollGate" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/TollGate/blob/main/README.md" title="TollGate"><img src="https://raw.githubusercontent.com/landjunge/TollGate/291b28ddb42ba52a9874e8c181ae1a73fe9b36d3/assets/readme/normalized/TollGate-large.svg" alt="TollGate" width="88" height="88"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/AgentAuthority/blob/master/README.de.md" title="Agent Authority"><img src="https://raw.githubusercontent.com/landjunge/AgentAuthority/1a1bc43b86ff713195549040d41ae2e3a5866064/assets/readme/normalized/Agent-Authority-large.svg" alt="Agent Authority" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/AgentAuthority/blob/master/README.md" title="Agent Authority"><img src="https://raw.githubusercontent.com/landjunge/AgentAuthority/1a1bc43b86ff713195549040d41ae2e3a5866064/assets/readme/normalized/Agent-Authority-large.svg" alt="Agent Authority" width="88" height="88"></a>
 </p>
 
-<p align="center"><sub>Eigenständige Zusatzwerkzeuge</sub><br>
-  <a href="https://github.com/landjunge/BlockDesign/blob/main/README.de.md" title="BlockDesign"><img src="assets/icons/addons/BlockDesign.svg" alt="BlockDesign" width="48" height="48"></a>
+<p align="center"><sub>Standalone tools</sub><br>
+  <a href="https://github.com/landjunge/BlockDesign/blob/main/README.md" title="BlockDesign"><img src="assets/icons/addons/BlockDesign.svg" alt="BlockDesign" width="48" height="48"></a>
   &nbsp;
-  <a href="#weitere-eigenständige-projekte" title="Kira Audio MIDI Studio"><img src="assets/icons/addons/KiraAudioMIDIStudio.svg" alt="Kira Audio MIDI Studio" width="48" height="48"></a>
+  <a href="#other-standalone-projects" title="Kira Audio MIDI Studio"><img src="assets/icons/addons/KiraAudioMIDIStudio.svg" alt="Kira Audio MIDI Studio" width="48" height="48"></a>
   &nbsp;
   <a href="https://github.com/landjunge/KirasShowbox#readme" title="KirasShowbox"><img src="assets/icons/addons/KirasShowbox.svg" alt="KirasShowbox" width="48" height="48"></a>
 </p>
 
 <!-- README-MEDIA:START -->
-## Einblicke
+## Screenshots
 
-Aufnahmen der laufenden Anwendungen vom 26. und 28. Dezember 2026. Ein Klick öffnet das Original in voller Größe. Die Bilder werden bei UI-Updates ersetzt.
+Screenshots from the running applications on 26 and 28 December 2026. Select a thumbnail for the full image. Screenshots are updated as the interfaces change.
 
 ### KiraBridge
 
-_Weitere Aufnahmen der aktuellen Oberfläche folgen._
+_More screenshots of the current interface will follow._
 
 ### ThreadDesk
 
-_ThreadDesk 0.2.2 · native Arbeitsbereichsansicht vom 28. Dezember 2026 mit isolierten synthetischen Beispieldaten. Die weiteren drei Vorschauen sind ältere Backend-Webansichten; native Ersatzbilder folgen._
+_ThreadDesk 0.2.2 · native workspace view from 28 December 2026 using isolated sample data. The other three previews show earlier web views of the backend until native views are available._
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/landjunge/ThreadDesk/cd39cfc97ce680714004608838ad91680949498f/assets/readme/media/threaddesk-01-workspace-native-20261228.png" title="Arbeitsbereich"><img src="https://raw.githubusercontent.com/landjunge/ThreadDesk/cd39cfc97ce680714004608838ad91680949498f/assets/readme/media/threaddesk-01-workspace-native-20261228.png" alt="Arbeitsbereich" width="220"></a>
+  <a href="https://raw.githubusercontent.com/landjunge/ThreadDesk/cd39cfc97ce680714004608838ad91680949498f/assets/readme/media/threaddesk-01-workspace-native-20261228.png" title="Workspace"><img src="https://raw.githubusercontent.com/landjunge/ThreadDesk/cd39cfc97ce680714004608838ad91680949498f/assets/readme/media/threaddesk-01-workspace-native-20261228.png" alt="Workspace" width="220"></a>
   <a href="assets/readme/media/threaddesk-02-graph-webdemo.png" title="Graph"><img src="assets/readme/media/threaddesk-02-graph-webdemo.png" alt="Graph" width="220"></a>
-  <a href="assets/readme/media/threaddesk-03-knowledge-webdemo.png" title="Wissenspool"><img src="assets/readme/media/threaddesk-03-knowledge-webdemo.png" alt="Wissenspool" width="220"></a>
-  <a href="assets/readme/media/threaddesk-04-data-webdemo.png" title="Sicherung und Wiederherstellung"><img src="assets/readme/media/threaddesk-04-data-webdemo.png" alt="Sicherung und Wiederherstellung" width="220"></a>
+  <a href="assets/readme/media/threaddesk-03-knowledge-webdemo.png" title="Knowledge pool"><img src="assets/readme/media/threaddesk-03-knowledge-webdemo.png" alt="Knowledge pool" width="220"></a>
+  <a href="assets/readme/media/threaddesk-04-data-webdemo.png" title="Backup and restore"><img src="assets/readme/media/threaddesk-04-data-webdemo.png" alt="Backup and restore" width="220"></a>
 </p>
 
 ### KirOS
 
-_Aktuelle Aufnahmen mit befüllten Beispielteams und Sitzungen folgen._
+_Updated screenshots with sample teams and sessions will follow._
 
 ### 4AllPass
 
-_Aufnahmen aus einem Beispieltresor folgen; keine privaten Tresordaten werden gezeigt._
+_Screenshots will use a sample vault to keep private data out of view._
 
 ### TollGate
 
-_Aktuelle Aufnahmen der neuen nativen macOS-Oberfläche folgen._
+_Screenshots of the new native macOS interface will follow._
 
 ### Agent Authority
 
-_macOS 0.1.0 · synthetische Beispieldaten (50 Agenten); aktueller installierter Iststand._
+_macOS 0.1.0 · synthetic examples with 50 agents in the installed build._
 
 <p align="center">
-  <a href="assets/readme/media/agentauthority-01-overview.png" title="Übersicht"><img src="assets/readme/media/agentauthority-01-overview.png" alt="Übersicht" width="220"></a>
-  <a href="assets/readme/media/agentauthority-02-actions.png" title="Aktionen"><img src="assets/readme/media/agentauthority-02-actions.png" alt="Aktionen" width="220"></a>
-  <a href="assets/readme/media/agentauthority-03-evidence.png" title="Nachweise"><img src="assets/readme/media/agentauthority-03-evidence.png" alt="Nachweise" width="220"></a>
+  <a href="assets/readme/media/agentauthority-01-overview.png" title="Overview"><img src="assets/readme/media/agentauthority-01-overview.png" alt="Overview" width="220"></a>
+  <a href="assets/readme/media/agentauthority-02-actions.png" title="Actions"><img src="assets/readme/media/agentauthority-02-actions.png" alt="Actions" width="220"></a>
+  <a href="assets/readme/media/agentauthority-03-evidence.png" title="Evidence"><img src="assets/readme/media/agentauthority-03-evidence.png" alt="Evidence" width="220"></a>
   <a href="assets/readme/media/agentauthority-04-graph.png" title="Graph"><img src="assets/readme/media/agentauthority-04-graph.png" alt="Graph" width="220"></a>
 </p>
 
 <!-- README-MEDIA:END -->
 
+**KiraBridge connects your words to your computer and the web.**
 
-**KiraBridge – die Brücke zwischen deiner Sprache, deinem Computer und dem Web.**
+KiraBridge uses app and website cards to describe different ways of operating software. Your AI can call supported functions directly. The [comparison with visual control](#app-cards-and-native-codex-computer-use-compared) shows how this worked in practice.
 
-KiraBridge setzt auf eine eigens entwickelte Technologie für schnelle, zuverlässige App- und Webseitensteuerung. Statt sich allein auf simulierte Mausklicks zu verlassen, verbindet sie verschiedene Bedienwege über App- und Website-Karten. So kann sie für unterstützte Funktionen einen geeigneten direkten Weg wählen. Erste praktische Tests zeigen, dass solche Programmzugriffe sehr schnell sein können.
+**From an idea to a result, by voice.**
 
-**Von der ersten Idee bis zum Ergebnis – alles per Sprache.**
+Tell your AI what's on your mind. ThreadDesk keeps your ideas, decisions and tasks together so you can pick up where you left off. Your AI can use applications, navigate the web, gather information and assign work to multiple agents. Results return to the relevant project.
 
-Du erzählst deiner KI, was dir gerade durch den Kopf geht. ThreadDesk hält deine Ideen, Entscheidungen und Aufgaben fest, damit nichts im Gespräch verloren geht. Deine KI kann Programme bedienen, im Web navigieren, Informationen zusammentragen und Aufgaben an mehrere Agenten verteilen. Deren Ergebnisse fließen zurück ins richtige Projekt, wo du jederzeit weiterarbeiten kannst.
+The KiraBridge Family brings project history, agent work, a password vault, cost control and evidence together across six standalone applications. End-to-end collaboration, including agents on your own server, is being evaluated.
 
-Die KiraBridge Family bringt zusammen, wofür du sonst viele getrennte Dienste brauchst: Projektgedächtnis, Agentenarbeit, Passworttresor, Kostenkontrolle und nachvollziehbare Ergebnisse. Sechs eigenständige Programme bilden dafür eine gemeinsame Arbeitsumgebung. Die vollständige Zusammenarbeit bis hin zu Agenten auf deinem eigenen Server wird derzeit praktisch erprobt.
+## What's in the Family?
 
-## Was gehört zur Family?
-
-| Anwendung | Was sie für dich macht |
+| Application | What it does for you |
 | --- | --- |
-| **[KiraBridge](https://github.com/landjunge/KiraBridge/blob/main/README.de.md)** | Verbindet deine KI mit deinem Rechner und unterstützten Programmen. Du kannst Aufgaben per Sprache oder Text formulieren, Dateien finden, App-Funktionen nutzen und Arbeit an KI-Assistenten übergeben. |
-| **[ThreadDesk](https://github.com/landjunge/ThreadDesk/blob/main/README.de.md)** | Dein Projektgedächtnis. Ideen, Aufgaben, Notizen, Dateien und Entscheidungen bleiben zusammen. Du kannst später an derselben Stelle weiterarbeiten, auch mit einem anderen KI-Assistenten. |
-| **[KirOS](https://github.com/landjunge/KirOS/blob/main/README.de.md)** | Deine Arbeitsumgebung für KI-Agenten. Mehrere Assistenten wie Codex und Claude bekommen eigene Sitzungen, sichtbare Aufgaben und Rollen. |
-| **[4AllPass](https://github.com/landjunge/4AllPass/blob/main/README.de.md)** | Dein Tresor für Passwörter, API-Schlüssel und Zugänge. Die sichere Nutzung von Zugangsdaten durch die übrigen Family-Apps ist ein zentrales Entwicklungsziel. |
-| **[TollGate](https://github.com/landjunge/TollGate/blob/main/README.de.md)** | Überblick über KI-Anbieter, Modelle und Kosten. Budgets sollen dir helfen, die Kosten deiner KI-Arbeit kontrollierbar zu halten. |
-| **[Agent Authority](https://github.com/landjunge/AgentAuthority/blob/master/README.de.md)** | Entstand aus der Forschung, wie mehrere einzeln harmlose Agentenhandlungen gemeinsam gefährlich werden können und mit wie wenigen Daten dies erkennbar ist. Daraus entwickelte sich ein datensparsamer, rein lesender Beobachter; seine Wirksamkeit in realen Abläufen wird noch geprüft. |
+| **[KiraBridge](https://github.com/landjunge/KiraBridge/blob/main/README.md)** | Connects your AI to your computer and supported applications. Use voice or text to find files, invoke functions and hand tasks to AI assistants. |
+| **[ThreadDesk](https://github.com/landjunge/ThreadDesk/blob/main/README.md)** | Keeps ideas, tasks, notes, files and decisions together. Resume a project with the same assistant or a different one. |
+| **[KirOS](https://github.com/landjunge/KirOS/blob/main/README.md)** | Gives agents such as Codex and Claude their own sessions, visible assignments and roles. |
+| **[4AllPass](https://github.com/landjunge/4AllPass/blob/main/README.md)** | A vault for passwords, API keys and credentials. Secure access from the other Family apps is a key development goal. |
+| **[TollGate](https://github.com/landjunge/TollGate/blob/main/README.md)** | Shows AI providers, models and costs. Budgets are designed to help you control spending. |
+| **[Agent Authority](https://github.com/landjunge/AgentAuthority/blob/master/README.md)** | A read-only observer that grew out of research on how apparently harmless agent actions can interact. It collects limited data and is still being evaluated in real workflows. |
 
-### Warum Agent Authority einen anderen Ansatz verfolgt
+### Why Agent Authority takes a different approach
 
-Die Forschungsfrage war, ob mehrere für sich harmlose, erlaubte Handlungen verschiedener KI-Agenten zusammen ein gefährliches oder verbotenes Ergebnis erzeugen können. Statt zunächst möglichst viele Ablaufdaten zu sammeln, untersuchte das Projekt, wie wenig Information zur Erkennung solcher Zusammenhänge nötig ist. Erst im Verlauf dieser Forschung entwickelte sich das Monitoring als praktische Anwendung. Erste modellierte Laborversuche sind dokumentiert, ein zuverlässiger Nachweis im realen Einsatz steht noch aus. [Forschungsansatz und Ergebnisse bei Agent Authority](https://github.com/landjunge/AgentAuthority/blob/master/README.de.md).
+The research began with a question. Can several individually harmless actions by one or more AI agents combine into a harmful outcome? The project explored how little information an observer would need to detect such connections. Initial lab scenarios are documented. Reliable detection in real use remains an open question. [Agent Authority research and results](https://github.com/landjunge/AgentAuthority/blob/master/README.md).
 
-## Wie kann ich die Family einsetzen?
+## How can I use the Family?
 
-- **Alltag und Computerbedienung:** Sprich mit deiner KI, statt dich durch Menüs und Dialoge zu klicken. Unterstützte Programmfunktionen können über geprüfte Bedienkarten angesprochen werden.
-- **Ideen und Projekte:** Beginne ein Vorhaben im Gespräch, sammle Entscheidungen und Aufgaben in ThreadDesk und setze später dort fort, ohne alte Chats zusammensuchen zu müssen.
-- **Softwareentwicklung:** Verteile Aufgaben an verschiedene KI-CLIs, halte ihre Arbeitsstände sichtbar und führe die Ergebnisse im richtigen Projekt zusammen.
-- **Kreative Arbeit mit Logic Pro:** In umfangreichen praktischen Versuchen sind bereits eigene Kompositionen und bearbeitbare Arrangements entstanden. Spezielle Logic-Karten vermitteln der KI musikalische Arbeitsabläufe und etablierte Audio-Engineering-Prinzipien, von einzelnen Instrumentenspuren über Arrangement bis zum Mixing. Ein großer Teil dieses Workflows lässt sich bereits per Sprache steuern. Mit jeder neuen geprüften App-Karte soll KiraBridge weitere Programme ebenso zuverlässig bedienen können.
-- **Webseiten:** Website Atlas und die Browser-Schablone sollen wiederkehrende Abläufe auf unterstützten Internetseiten zuverlässig erfassen und bedienen. Kleinanzeigen ist eines der ersten praktischen Testbeispiele.
+- **Everyday tasks.** Tell your AI what to do. It can use checked cards for supported application functions.
+- **Ideas and projects.** Start in conversation, record decisions and tasks in ThreadDesk and resume later without searching old chats.
+- **Software development.** Assign tasks across AI command-line tools, track their progress and bring the results back into the right project.
+- **Creative work in Logic Pro.** Practical trials produced original compositions and editable arrangements. Logic cards describe workflows and audio engineering principles from individual tracks to arrangement and mixing. Voice control already covers much of this work. New cards are intended to extend that control to other applications.
+- **Websites.** Website Atlas and the browser overlay aim to identify and repeat common workflows on supported websites. Kleinanzeigen is an early example.
 
-Dabei gehen wir einen anderen Weg als eine reine Maussteuerung: App Atlas und Website Atlas beschreiben die Funktionen der Programme und Webseiten in erweiterbaren, geprüften Karten. KiraBridge soll über seine Schnittstellen jeweils den schnellsten zuverlässigen Bedienweg wählen. Neue Karten können künftig gemeinsam erweitert und getestet werden.
+App Atlas and Website Atlas describe functions in extensible cards. KiraBridge aims to choose the fastest reliable method available for each action. Contributors can help expand and check the cards.
 
-## Wie arbeiten die Anwendungen zusammen?
+## App cards and native Codex Computer Use compared
 
-Stell dir vor, du möchtest eine neue Idee umsetzen. Du beschreibst sie deiner KI. ThreadDesk hält das Vorhaben fest, KirOS stellt die passenden KI-Sitzungen bereit, TollGate kontrolliert das Budget, und 4AllPass soll den berechtigten Zugang zu benötigten Diensten ermöglichen. KiraBridge verbindet die einzelnen Schritte; Agent Authority hält die Nachweise fest.
+The comparison on one Mac included archiving a file and editing a travel plan. Both methods produced the copy and the correct text. Only the card run put the note in its destination folder.
 
-Agenten sollen auch auf deinem eigenen Server weiterarbeiten können, während du etwas anderes machst. Ihre Rückmeldungen, Zwischenergebnisse und offenen Fragen gehören direkt in ThreadDesk. Der **Hausmeister** ist eine ergänzende KI-Rolle: Er soll den Überblick behalten, offene Arbeit erkennen und die Projektablage sorgfältig aufräumen, damit du nicht selbst hinter jedem Arbeitsschritt herräumen musst.
+![KiraBridge versus Codex Computer Use in seconds. Finder 86.812 versus at least 210.410. Notes 91.614 versus 395.354.](https://raw.githubusercontent.com/landjunge/KiraBridge-App-Atlas/3eb5d2f2dce646840cf803b9ea70d05d7f26069c/docs/benchmark-2026-12-30/times.en.svg)
 
-Das ist das gemeinsame Zielbild. Viele Bausteine werden bereits praktisch erprobt; der vollständige Serverbetrieb, die automatische Rückmeldung und der Hausmeister sind noch nicht durchgängig abgenommen.
+On 30 December 2026 the MCP runs took **at least 58.74% less time in Finder** and **76.83% less in Notes**. These elapsed-time ratios (at least 2.42× and 4.32×) include partial results. One MCP text change lacked confirmation. Only the card run included an eBay mock auction. On Kleinanzeigen the visual run stopped at the precheck. An overall speedup would be misleading.
+
+[Timings, individual tasks and calculations](https://github.com/landjunge/KiraBridge-App-Atlas/blob/main/docs/benchmark-2026-12-30/README.md)
+
+## How do the applications work together?
+
+Imagine starting a project by describing your idea. ThreadDesk keeps the context, KirOS provides the AI sessions and TollGate monitors costs. 4AllPass is designed to provide authorized access to services. KiraBridge connects the steps and Agent Authority records evidence.
+
+The goal is for agents to work on your own server while you do something else, returning updates and questions to the relevant ThreadDesk project. An additional AI role called the **Janitor** is intended to identify outstanding work and keep the project organized.
+
+Many parts are being evaluated in practice. Full server operation, automatic reporting and the Janitor still await end-to-end validation.
 
 ## Kiras Showbox
 
-**[Kiras Showbox](https://github.com/landjunge/KirasShowbox)** ist ein eigenständig nutzbarer Webplayer für Präsentationen, Animationen, kurze Filmchen und andere Inhalte. Du kannst eigene Inhalte gestalten, im Browser zeigen oder in deine Website und deine Programme einbetten, unabhängig von KiraBridge. Wie du deine Showbox einsetzt, entscheidest du selbst. Ein [Webplayer und Market](https://showbox.netzwerkpunkt.de/) sowie ein lokales Beispiel stehen separat zur Verfügung.
+**[Kiras Showbox](https://github.com/landjunge/KirasShowbox)** is a standalone web player for presentations, animations, short videos and other content. Create your own material, play it in a browser or embed it in websites and programs independently of KiraBridge. A [web player and market](https://showbox.netzwerkpunkt.de/) and a local example are available separately.
 
-Innerhalb der sechs Family-Apps ist die Showbox zugleich das gemeinsame Präsentations- und Hilfemodul: kleine Filme, Demos, wechselnde Tipps, Family-News und kontextbezogene Aktivhilfe. Die neue Integration wird derzeit geprüft.
+Inside the six Family applications, Showbox also provides a shared way to present short videos, demos, tips, Family news and contextual help. This integration is being evaluated.
 
-## Ausprobieren und mitmachen
+## Try it and contribute
 
-Die Family befindet sich in aktiver Entwicklung. Die einzelnen Repositories enthalten die jeweilige Beschreibung, verfügbare Vorschau-Versionen und Installationshinweise. Ein gemeinsames Portal auf Debian und getrennte Testzugänge werden vorbereitet; sie sind noch nicht öffentlich verfügbar.
+The Family is in active development. Each repository describes its software, available preview versions and installation instructions. A shared portal on Debian and separate test accounts are in preparation and are not yet public.
 
-Du möchtest beitragen? Neue App-Karten, Website-Karten, Fehlerberichte und nachvollziehbare Praxistests sind willkommen. Die erste gemeinsame Testgruppe ist geplant.
+Contributions are welcome, including app and website cards, bug reports and reproducible practical comparisons. A first joint test group is planned.
 
-**[KiraBridge entdecken](https://github.com/landjunge/KiraBridge/blob/main/README.de.md)** · **[Fragen und Feedback](https://github.com/landjunge/KiraBridge/discussions/520)**
+**[Explore KiraBridge](https://github.com/landjunge/KiraBridge/blob/main/README.md)** · **[Questions and feedback](https://github.com/landjunge/KiraBridge/discussions/520)**
 
-## Weitere eigenständige Projekte
+## Other standalone projects
 
-- **[BlockDesign](https://github.com/landjunge/BlockDesign/blob/main/README.de.md):** Ein lokaler visueller Editor, mit dem du aus frei angeordneten Blöcken, Ebenen und Skizzen Ideen für Webseiten und Oberflächen entwickelst. Projekte, Entwürfe und Verlauf bleiben auf deinem Rechner. KI-gestützte Bearbeitung ist experimentell; Sprachsteuerung und Website-Export sind geplant.
-- **Kira Audio MIDI Studio:** Die modulare Schaltzentrale für dein Musikstudio auf iPad und Mac. Ziel ist eine virtuelle Patchbay, mit der du Instrumente, Synthesizer, MIDI-Geräte, Mixer und Controller miteinander verbindest und über eine gemeinsame Oberfläche steuerst. Eigene Geräteszenen und Live-Workflows sollen das Studio flexibel machen. Eigenständiges Projekt in Entwicklung.
+- **[BlockDesign](https://github.com/landjunge/BlockDesign/blob/main/README.md)** is a local visual editor for exploring websites and interfaces using blocks, layers and sketches. Your work, history and drafts stay on your computer. Voice control is experimental and website export is planned.
+- **Kira Audio MIDI Studio** is a control center in development for iPad and Mac. It aims to connect and control devices, virtual instruments, effects and a mixer through a virtual patchbay, with device scenes and live workflows.
 
-Zusammen mit der eigenständig nutzbaren [Kiras Showbox](#kiras-showbox) ergänzen beide die Family. Sie sind keine zusätzlichen Kernprogramme.
+These projects and [Kiras Showbox](#kiras-showbox) complement the six core applications.
 
-## Für Entwickler
+## For developers
 
-Die eigenständigen Entwicklungswerkzeuge [App Atlas](https://github.com/landjunge/KiraBridge-App-Atlas-Public) (Bedienkarten erstellen und prüfen) und [App Adapters](https://github.com/landjunge/KiraBridge-App-Adapters-Public) (gemeinsame plattformübergreifende Schnittstellenbibliothek) können auch separat aus dem Quellcode genutzt werden. Sie sind technische Bausteine, keine weiteren Endnutzer-Apps.
+[App Atlas](https://github.com/landjunge/KiraBridge-App-Atlas#readme) creates and checks control cards. [App Adapters](https://github.com/landjunge/KiraBridge-App-Adapters-Public) provides a shared cross-platform interface library. Both development tools can be used independently from source.
 
-- [Aktueller Quellstand und technischer Plattform-Audit](docs/PLATTFORM-AUDIT.md)
-- [Gemeinsame Architekturentscheidungen](decisions/README.md)
-- [Verbindliche Icon- und Designvorgaben](docs/ICON-DESIGN.md)
-- [Gemeinsames UI-Schema und spätere Header-Erweiterung](docs/UI-DESIGN.md)
-- [Gemeinsame README-Mediengalerien](docs/README-MEDIA.md)
-- [Gemeinsame Datei- und Ablagestruktur](docs/FILE-STRUCTURE.md)
-- [Einstieg für KI-Assistenten](AGENTS.md)
+Further technical references in German
+
+- [Current source and platform audit](docs/PLATTFORM-AUDIT.md)
+- [Shared architecture decisions](decisions/README.md)
+- [Icon and design guidelines](docs/ICON-DESIGN.md)
+- [Shared interface schema and header extensions](docs/UI-DESIGN.md)
+- [README media galleries](docs/README-MEDIA.md)
+- [File and directory structure](docs/FILE-STRUCTURE.md)
+- [Guide for AI assistants](AGENTS.md)
