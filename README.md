@@ -1,21 +1,21 @@
 # KiraBridge Family
 
 <p align="center">
-  <a href="https://github.com/landjunge/KiraBridge#readme" title="KiraBridge"><img src="https://raw.githubusercontent.com/landjunge/KiraBridge/f9bdd445f73222ecf3db25f27bc4f494c943dc41/assets/readme/normalized/KiraBridge-large.svg" alt="KiraBridge" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/KiraBridge/blob/main/README.de.md" title="KiraBridge"><img src="https://raw.githubusercontent.com/landjunge/KiraBridge/f9bdd445f73222ecf3db25f27bc4f494c943dc41/assets/readme/normalized/KiraBridge-large.svg" alt="KiraBridge" width="88" height="88"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/ThreadDesk#readme" title="ThreadDesk"><img src="https://raw.githubusercontent.com/landjunge/ThreadDesk/e2956f02162c8d0c6215ccb0a34eaeda032ff8dc/assets/readme/normalized/ThreadDesk-large.svg" alt="ThreadDesk" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/ThreadDesk/blob/main/README.de.md" title="ThreadDesk"><img src="https://raw.githubusercontent.com/landjunge/ThreadDesk/e2956f02162c8d0c6215ccb0a34eaeda032ff8dc/assets/readme/normalized/ThreadDesk-large.svg" alt="ThreadDesk" width="88" height="88"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/KirOS#readme" title="KirOS"><img src="https://raw.githubusercontent.com/landjunge/KirOS/2838b771320889048332e6b8564f52fee3f8c2c5/assets/readme/normalized/KirOS-large.svg" alt="KirOS" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/KirOS/blob/main/README.de.md" title="KirOS"><img src="https://raw.githubusercontent.com/landjunge/KirOS/2838b771320889048332e6b8564f52fee3f8c2c5/assets/readme/normalized/KirOS-large.svg" alt="KirOS" width="88" height="88"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/4AllPass#readme" title="4AllPass"><img src="https://raw.githubusercontent.com/landjunge/4AllPass/464e5ad3d717ca3124e71b84e5ae843d71498bb0/assets/readme/normalized/4AllPass-large.svg" alt="4AllPass" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/4AllPass/blob/main/README.de.md" title="4AllPass"><img src="https://raw.githubusercontent.com/landjunge/4AllPass/464e5ad3d717ca3124e71b84e5ae843d71498bb0/assets/readme/normalized/4AllPass-large.svg" alt="4AllPass" width="88" height="88"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/TollGate#readme" title="TollGate"><img src="https://raw.githubusercontent.com/landjunge/TollGate/291b28ddb42ba52a9874e8c181ae1a73fe9b36d3/assets/readme/normalized/TollGate-large.svg" alt="TollGate" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/TollGate/blob/main/README.de.md" title="TollGate"><img src="https://raw.githubusercontent.com/landjunge/TollGate/291b28ddb42ba52a9874e8c181ae1a73fe9b36d3/assets/readme/normalized/TollGate-large.svg" alt="TollGate" width="88" height="88"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/AgentAuthority#readme" title="Agent Authority"><img src="https://raw.githubusercontent.com/landjunge/AgentAuthority/1a1bc43b86ff713195549040d41ae2e3a5866064/assets/readme/normalized/Agent-Authority-large.svg" alt="Agent Authority" width="88" height="88"></a>
+  <a href="https://github.com/landjunge/AgentAuthority/blob/master/README.de.md" title="Agent Authority"><img src="https://raw.githubusercontent.com/landjunge/AgentAuthority/1a1bc43b86ff713195549040d41ae2e3a5866064/assets/readme/normalized/Agent-Authority-large.svg" alt="Agent Authority" width="88" height="88"></a>
 </p>
 
 <p align="center"><sub>Eigenständige Zusatzwerkzeuge</sub><br>
-  <a href="https://github.com/landjunge/BlockDesign#readme" title="BlockDesign"><img src="assets/icons/addons/BlockDesign.svg" alt="BlockDesign" width="48" height="48"></a>
+  <a href="https://github.com/landjunge/BlockDesign/blob/main/README.de.md" title="BlockDesign"><img src="assets/icons/addons/BlockDesign.svg" alt="BlockDesign" width="48" height="48"></a>
   &nbsp;
   <a href="#weitere-eigenständige-projekte" title="Kira Audio MIDI Studio"><img src="assets/icons/addons/KiraAudioMIDIStudio.svg" alt="Kira Audio MIDI Studio" width="48" height="48"></a>
   &nbsp;
@@ -82,16 +82,16 @@ Die KiraBridge Family bringt zusammen, wofür du sonst viele getrennte Dienste b
 
 | Anwendung | Was sie für dich macht |
 | --- | --- |
-| **[KiraBridge](https://github.com/landjunge/KiraBridge)** | Verbindet deine KI mit deinem Rechner und unterstützten Programmen. Du kannst Aufgaben per Sprache oder Text formulieren, Dateien finden, App-Funktionen nutzen und Arbeit an KI-Assistenten übergeben. |
-| **[ThreadDesk](https://github.com/landjunge/ThreadDesk)** | Dein Projektgedächtnis. Ideen, Aufgaben, Notizen, Dateien und Entscheidungen bleiben zusammen. Du kannst später an derselben Stelle weiterarbeiten, auch mit einem anderen KI-Assistenten. |
-| **[KirOS](https://github.com/landjunge/KirOS)** | Deine Arbeitsumgebung für KI-Agenten. Mehrere Assistenten wie Codex und Claude bekommen eigene Sitzungen, sichtbare Aufgaben und Rollen. |
-| **[4AllPass](https://github.com/landjunge/4AllPass)** | Dein Tresor für Passwörter, API-Schlüssel und Zugänge. Die sichere Nutzung von Zugangsdaten durch die übrigen Family-Apps ist ein zentrales Entwicklungsziel. |
-| **[TollGate](https://github.com/landjunge/TollGate)** | Überblick über KI-Anbieter, Modelle und Kosten. Budgets sollen dir helfen, die Kosten deiner KI-Arbeit kontrollierbar zu halten. |
-| **[Agent Authority](https://github.com/landjunge/AgentAuthority)** | Entstand aus der Forschung, wie mehrere einzeln harmlose Agentenhandlungen gemeinsam gefährlich werden können und mit wie wenigen Daten dies erkennbar ist. Daraus entwickelte sich ein datensparsamer, rein lesender Beobachter; seine Wirksamkeit in realen Abläufen wird noch geprüft. |
+| **[KiraBridge](https://github.com/landjunge/KiraBridge/blob/main/README.de.md)** | Verbindet deine KI mit deinem Rechner und unterstützten Programmen. Du kannst Aufgaben per Sprache oder Text formulieren, Dateien finden, App-Funktionen nutzen und Arbeit an KI-Assistenten übergeben. |
+| **[ThreadDesk](https://github.com/landjunge/ThreadDesk/blob/main/README.de.md)** | Dein Projektgedächtnis. Ideen, Aufgaben, Notizen, Dateien und Entscheidungen bleiben zusammen. Du kannst später an derselben Stelle weiterarbeiten, auch mit einem anderen KI-Assistenten. |
+| **[KirOS](https://github.com/landjunge/KirOS/blob/main/README.de.md)** | Deine Arbeitsumgebung für KI-Agenten. Mehrere Assistenten wie Codex und Claude bekommen eigene Sitzungen, sichtbare Aufgaben und Rollen. |
+| **[4AllPass](https://github.com/landjunge/4AllPass/blob/main/README.de.md)** | Dein Tresor für Passwörter, API-Schlüssel und Zugänge. Die sichere Nutzung von Zugangsdaten durch die übrigen Family-Apps ist ein zentrales Entwicklungsziel. |
+| **[TollGate](https://github.com/landjunge/TollGate/blob/main/README.de.md)** | Überblick über KI-Anbieter, Modelle und Kosten. Budgets sollen dir helfen, die Kosten deiner KI-Arbeit kontrollierbar zu halten. |
+| **[Agent Authority](https://github.com/landjunge/AgentAuthority/blob/master/README.de.md)** | Entstand aus der Forschung, wie mehrere einzeln harmlose Agentenhandlungen gemeinsam gefährlich werden können und mit wie wenigen Daten dies erkennbar ist. Daraus entwickelte sich ein datensparsamer, rein lesender Beobachter; seine Wirksamkeit in realen Abläufen wird noch geprüft. |
 
 ### Warum Agent Authority einen anderen Ansatz verfolgt
 
-Die Forschungsfrage war, ob mehrere für sich harmlose, erlaubte Handlungen verschiedener KI-Agenten zusammen ein gefährliches oder verbotenes Ergebnis erzeugen können. Statt zunächst möglichst viele Ablaufdaten zu sammeln, untersuchte das Projekt, wie wenig Information zur Erkennung solcher Zusammenhänge nötig ist. Erst im Verlauf dieser Forschung entwickelte sich das Monitoring als praktische Anwendung. Erste modellierte Laborversuche sind dokumentiert, ein zuverlässiger Nachweis im realen Einsatz steht noch aus. [Forschungsansatz und Ergebnisse bei Agent Authority](https://github.com/landjunge/AgentAuthority#readme).
+Die Forschungsfrage war, ob mehrere für sich harmlose, erlaubte Handlungen verschiedener KI-Agenten zusammen ein gefährliches oder verbotenes Ergebnis erzeugen können. Statt zunächst möglichst viele Ablaufdaten zu sammeln, untersuchte das Projekt, wie wenig Information zur Erkennung solcher Zusammenhänge nötig ist. Erst im Verlauf dieser Forschung entwickelte sich das Monitoring als praktische Anwendung. Erste modellierte Laborversuche sind dokumentiert, ein zuverlässiger Nachweis im realen Einsatz steht noch aus. [Forschungsansatz und Ergebnisse bei Agent Authority](https://github.com/landjunge/AgentAuthority/blob/master/README.de.md).
 
 ## Wie kann ich die Family einsetzen?
 
@@ -123,11 +123,11 @@ Die Family befindet sich in aktiver Entwicklung. Die einzelnen Repositories enth
 
 Du möchtest beitragen? Neue App-Karten, Website-Karten, Fehlerberichte und nachvollziehbare Praxistests sind willkommen. Die erste gemeinsame Testgruppe ist geplant.
 
-**[KiraBridge entdecken](https://github.com/landjunge/KiraBridge)** · **[Fragen und Feedback](https://github.com/landjunge/KiraBridge/discussions/520)**
+**[KiraBridge entdecken](https://github.com/landjunge/KiraBridge/blob/main/README.de.md)** · **[Fragen und Feedback](https://github.com/landjunge/KiraBridge/discussions/520)**
 
 ## Weitere eigenständige Projekte
 
-- **[BlockDesign](https://github.com/landjunge/BlockDesign):** Ein lokaler visueller Editor, mit dem du aus frei angeordneten Blöcken, Ebenen und Skizzen Ideen für Webseiten und Oberflächen entwickelst. Projekte, Entwürfe und Verlauf bleiben auf deinem Rechner. KI-gestützte Bearbeitung ist experimentell; Sprachsteuerung und Website-Export sind geplant.
+- **[BlockDesign](https://github.com/landjunge/BlockDesign/blob/main/README.de.md):** Ein lokaler visueller Editor, mit dem du aus frei angeordneten Blöcken, Ebenen und Skizzen Ideen für Webseiten und Oberflächen entwickelst. Projekte, Entwürfe und Verlauf bleiben auf deinem Rechner. KI-gestützte Bearbeitung ist experimentell; Sprachsteuerung und Website-Export sind geplant.
 - **Kira Audio MIDI Studio:** Die modulare Schaltzentrale für dein Musikstudio auf iPad und Mac. Ziel ist eine virtuelle Patchbay, mit der du Instrumente, Synthesizer, MIDI-Geräte, Mixer und Controller miteinander verbindest und über eine gemeinsame Oberfläche steuerst. Eigene Geräteszenen und Live-Workflows sollen das Studio flexibel machen. Eigenständiges Projekt in Entwicklung.
 
 Zusammen mit der eigenständig nutzbaren [Kiras Showbox](#kiras-showbox) ergänzen beide die Family. Sie sind keine zusätzlichen Kernprogramme.
